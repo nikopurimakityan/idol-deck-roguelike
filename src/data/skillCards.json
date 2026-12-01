@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "skill_spark_appeal",
+    "name": "スパークアピール",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 40,
+    "focusGain": 2,
+    "description": "基礎点40の軽快なアピール。輝き+2。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_vocal_flash",
+    "name": "ボーカルフラッシュ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "vocal",
+    "baseScore": 42,
+    "description": "Vo属性の安定アピール。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_dance_step",
+    "name": "ダンスステップ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "dance",
+    "baseScore": 42,
+    "description": "Da属性の安定アピール。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_visual_shine",
+    "name": "ビジュアルシャイン",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "visual",
+    "baseScore": 42,
+    "description": "Vi属性の安定アピール。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_grand_appeal",
+    "name": "グランドアピール",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 100,
+    "voltageGain": 4,
+    "description": "コスト2の高火力アピール。基礎点100・ボルテージ+4。",
+    "rarity": "R",
+    "upgradeStyle": "cost_down"
+  },
+  {
+    "id": "skill_overdrive",
+    "name": "オーバードライブ",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 95,
+    "staminaCost": 8,
+    "description": "スタミナを少し削って大アピール。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_voltage_up",
+    "name": "ボルテージアップ",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "free",
+    "voltageGain": 10,
+    "focusGain": 2,
+    "description": "ボルテージを+10し、輝き+2。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_voltage_boost",
+    "name": "ボルテージブースト",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "free",
+    "voltageGain": 16,
+    "description": "ボルテージを大きく+16する。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_focus_light",
+    "name": "きらめき",
+    "cost": 1,
+    "category": "focus",
+    "attribute": "free",
+    "focusGain": 12,
+    "description": "輝きを+12積む。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_focus_bloom",
+    "name": "輝きの開花",
+    "cost": 2,
+    "category": "focus",
+    "attribute": "free",
+    "focusGain": 28,
+    "description": "輝きを大きく+28積む。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_focus_appeal",
+    "name": "フォーカスアピール",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 18,
+    "focusGain": 8,
+    "description": "軽いアピールと同時に輝きを積む。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_encore_draw",
+    "name": "アンコールドロー",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "drawCount": 2,
+    "description": "追加で2枚ドローする。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_ap_charge",
+    "name": "APチャージ",
+    "cost": 0,
+    "category": "support",
+    "attribute": "free",
+    "apGain": 1,
+    "focusGain": 2,
+    "exhaust": true,
+    "description": "APを+1し、輝き+2。このライブ中は1回限り。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_mental_heal",
+    "name": "リラックス",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "mentalGain": 18,
+    "focusGain": 3,
+    "description": "メンタル+18し、輝き+3。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_fever_combo",
+    "name": "フィーバーコンボ",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 55,
+    "voltageGain": 3,
+    "focusGain": 6,
+    "description": "アピールしつつボルテージと輝きを同時に伸ばす。",
+    "rarity": "UR"
+  },
+  {
+    "id": "skill_combo_rush",
+    "name": "コンボラッシュ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 20,
+    "description": "このターンにプレイした枚数×12を基礎点に加算。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "score_per_cards_played",
+        "value": 12
+      }
+    ]
+  },
+  {
+    "id": "skill_chain_spark",
+    "name": "チェインスパーク",
+    "cost": 0,
+    "category": "support",
+    "attribute": "free",
+    "drawCount": 1,
+    "description": "0コストで1枚ドロー。連打の起点。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_cost_zero_link",
+    "name": "ゼロリンク",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "手札の別カード1枚をこのターン0コストにする。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "zero_cost_other_hand"
+      }
+    ]
+  },
+  {
+    "id": "skill_combo_finale",
+    "name": "コンボフィナーレ",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 40,
+    "description": "このターンのプレイ枚数×0.25を倍率に加算。",
+    "rarity": "UR",
+    "effects": [
+      {
+        "type": "mult_per_cards_played",
+        "value": 0.25
+      }
+    ]
+  },
+  {
+    "id": "skill_quick_tap",
+    "name": "クイックタップ",
+    "cost": 0,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 16,
+    "voltageGain": 1,
+    "description": "0コストの軽いアピール（基礎点16・ボルテージ+1）。コンボを稼ぐ。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_purge_spotlight",
+    "name": "パージスポット",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "exhaust": true,
+    "description": "手札1枚を除外し、基礎点80を得る。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "exhaust_other",
+        "reward": "score",
+        "value": 80
+      }
+    ]
+  },
+  {
+    "id": "skill_purge_charge",
+    "name": "パージチャージ",
+    "cost": 0,
+    "category": "support",
+    "attribute": "free",
+    "exhaust": true,
+    "description": "手札1枚を除外し、AP+2を得る。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "exhaust_other",
+        "reward": "ap",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "skill_exhaust_finale",
+    "name": "イグゾーストフィナーレ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 40,
+    "description": "基礎点40。このライブの除外枚数×22を基礎点に加算。",
+    "rarity": "UR",
+    "effects": [
+      {
+        "type": "score_per_exhausted",
+        "value": 22
+      }
+    ]
+  },
+  {
+    "id": "skill_void_bloom",
+    "name": "ヴォイドブルーム",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 25,
+    "description": "除外枚数×0.3を倍率に加算。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "mult_per_exhausted",
+        "value": 0.3
+      }
+    ]
+  },
+  {
+    "id": "skill_burn_out",
+    "name": "バーンアウト",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 110,
+    "staminaCost": 10,
+    "description": "スタミナ10を消費して破格の基礎点。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_anxiety_edge",
+    "name": "アンクシエティエッジ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 20,
+    "description": "デッキ内のお邪魔1枚につき倍率+0.5。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "mult_per_curse",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "skill_fatigue_convert",
+    "name": "疲労コンバート",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 30,
+    "description": "デッキ内のお邪魔1枚につき基礎点+25。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "score_per_curse",
+        "value": 25
+      }
+    ]
+  },
+  {
+    "id": "skill_reckless_volt",
+    "name": "レックレスボルト",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "free",
+    "voltageGain": 12,
+    "staminaCost": 5,
+    "description": "スタミナ5でボルテージ+12。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_encore_prep",
+    "name": "アンコール準備",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "exhaust": true,
+    "description": "次のアピール1回だけ最終倍率×2.0。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "next_appeal_mult",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "skill_next_ap_surge",
+    "name": "ネクストAPサージ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "次のターン開始時AP+2。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "next_turn_ap",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "skill_next_draw_wave",
+    "name": "ネクストドローウェーブ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "次のターン開始時ドロー+2。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "next_turn_draw",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "skill_prep_set",
+    "name": "セットリスト調整",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "exhaust": true,
+    "description": "次ターンAP+1・ドロー+2、次アピール×1.6。使い切り。",
+    "rarity": "UR",
+    "effects": [
+      {
+        "type": "next_turn_ap",
+        "value": 1
+      },
+      {
+        "type": "next_turn_draw",
+        "value": 2
+      },
+      {
+        "type": "next_appeal_mult",
+        "value": 1.6
+      }
+    ],
+    "upgradeStyle": "cost_down"
+  },
+  {
+    "id": "skill_standby_keep",
+    "name": "スタンバイキープ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "apGain": 1,
+    "mentalGain": 6,
+    "standby": true,
+    "description": "AP+1、メンタル+6。スタンバイ：ターン終了時も手札に残る。",
+    "rarity": "R",
+    "color": "#38BDF8"
+  },
+  {
+    "id": "skill_opening_spark",
+    "name": "オープニングスパーク",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 42,
+    "voltageGain": 8,
+    "opening": true,
+    "description": "42点アピール、Volt+8。オープニング：1ターン目の初手に優先して入る。",
+    "rarity": "R",
+    "color": "#FBBF24"
+  },
+  {
+    "id": "skill_anthem_focus_wave",
+    "name": "輝きのアンセム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "free",
+    "focusGain": 6,
+    "anthemEffect": {
+      "type": "turn_focus",
+      "value": 4
+    },
+    "description": "輝き+6し除外。以降毎ターン開始時に輝き+4（ライブ終了まで）。",
+    "rarity": "SR",
+    "color": "#A78BFA"
+  },
+  {
+    "id": "skill_anthem_passion",
+    "name": "情熱のアンセム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "vocal",
+    "voltageGain": 8,
+    "exhaust": true,
+    "anthemEffect": {
+      "type": "turn_voltage",
+      "value": 6
+    },
+    "description": "ボルテージ+8し除外。以降、毎ターン開始時にボルテージ+6。",
+    "rarity": "SR",
+    "upgradeStyle": "cost_down"
+  },
+  {
+    "id": "skill_anthem_echo",
+    "name": "残響のアンセム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "free",
+    "exhaust": true,
+    "anthemEffect": {
+      "type": "on_play_score",
+      "value": 15
+    },
+    "description": "除外。以降、カードを1枚使うたびにスコア+15。コンボ連打に強いアンセム。",
+    "rarity": "SR",
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_anthem_sparkle",
+    "name": "煌めきのアンセム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "visual",
+    "voltageGain": 5,
+    "exhaust": true,
+    "anthemEffect": {
+      "type": "on_play_voltage",
+      "value": 4
+    },
+    "description": "ボルテージ+5し除外。以降、カードを1枚使うたびにボルテージ+4。",
+    "rarity": "SR",
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_anthem_rhythm",
+    "name": "躍動のリズム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "dance",
+    "exhaust": true,
+    "anthemEffect": {
+      "type": "on_play_ap_every_3",
+      "value": 2
+    },
+    "description": "除外。以降、同一ターンにカードを3枚使うたびにAP+2。連打の切り札アンセム。",
+    "rarity": "UR",
+    "upgradeStyle": "cost_down"
+  },
+  {
+    "id": "skill_standby_climax",
+    "name": "渾身のサビ",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 100,
+    "staminaCost": 8,
+    "standby": true,
+    "effects": [
+      {
+        "type": "score_per_cards_played",
+        "value": 8
+      }
+    ],
+    "description": "温存し、サビや注目パートまで撃つフィニッシャー。スコア+100し、このターンに使用したカード1枚につき追加でスコア+8。スタミナ-8。",
+    "rarity": "SR",
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_standby_encore",
+    "name": "アンコール",
+    "cost": 2,
+    "category": "support",
+    "attribute": "free",
+    "standby": true,
+    "effects": [
+      {
+        "type": "next_appeal_mult",
+        "value": 1.7
+      },
+      {
+        "type": "score_per_curse",
+        "value": 5
+      }
+    ],
+    "description": "温存し、勝負のターンに使用。次に使うアピールカードのスコアが1.7倍になり、お邪魔札1枚につき追加でスコア+5。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_opening_overture",
+    "name": "序曲",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "free",
+    "voltageGain": 10,
+    "drawCount": 1,
+    "opening": true,
+    "description": "1ターン目の初手に確定。ボルテージ+10し、カードを1枚ドローする。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_opening_spotlight",
+    "name": "スポットライト",
+    "cost": 2,
+    "category": "focus",
+    "attribute": "visual",
+    "focusGain": 12,
+    "opening": true,
+    "effects": [
+      {
+        "type": "next_turn_draw",
+        "value": 1
+      }
+    ],
+    "description": "1ターン目の初手に確定。輝き+12し、次のターンの開始時にカードを1枚ドローする立ち上げ札。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_vo_warm_voice",
+    "name": "温かな声",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "vocal",
+    "voltageGain": 6,
+    "drawCount": 1,
+    "description": "ボルテージ+6し、カードを1枚ドローする。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_vo_high_note",
+    "name": "清らかな高音",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "vocal",
+    "baseScore": 50,
+    "voltageGain": 6,
+    "description": "スコア+50し、ボルテージ+6。高効率なボーカルアピール。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_vo_chorus_burst",
+    "name": "轟くコーラス",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "vocal",
+    "baseScore": 85,
+    "voltageGain": 10,
+    "focusGain": 8,
+    "description": "スコア+85し、ボルテージ+10、輝き+8。王道のエース札。",
+    "rarity": "SR",
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_da_quick_step",
+    "name": "クイックステップ",
+    "cost": 0,
+    "category": "appeal",
+    "attribute": "dance",
+    "baseScore": 18,
+    "voltageGain": 3,
+    "description": "スコア+18し、ボルテージ+3。軽快な手数札。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_da_acrobat_turn",
+    "name": "華麗な宙返り",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "dance",
+    "baseScore": 75,
+    "staminaCost": 9,
+    "description": "スタミナ-9。代わりにスコア+75を叩き出すダンスの大技。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_da_beat_chain",
+    "name": "連打の拍子",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "dance",
+    "baseScore": 30,
+    "effects": [
+      {
+        "type": "mult_per_cards_played",
+        "value": 0.2
+      }
+    ],
+    "description": "スコア+30。このターンに使用したカード1枚につき、このカードのスコアの倍率が+0.2。連打の締めに。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_vi_wink_appeal",
+    "name": "愛嬌のあるウィンク",
+    "cost": 1,
+    "category": "focus",
+    "attribute": "visual",
+    "focusGain": 8,
+    "mentalGain": 8,
+    "description": "輝き+8し、メンタル+8。安定したビジュアル札。",
+    "rarity": "N"
+  },
+  {
+    "id": "skill_vi_prism_pose",
+    "name": "プリズムポーズ",
+    "cost": 1,
+    "category": "focus",
+    "attribute": "visual",
+    "focusGain": 16,
+    "standby": true,
+    "effects": [
+      {
+        "type": "next_turn_draw",
+        "value": 1
+      }
+    ],
+    "description": "温存し、勝負のターンに使用。輝き+16し、次のターンの開始時にカードを1枚ドローする。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_exhaust_trim",
+    "name": "整える手",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "drawCount": 1,
+    "effects": [
+      {
+        "type": "exhaust_other",
+        "reward": "ap",
+        "value": 2
+      }
+    ],
+    "description": "手札からカード1枚を除外し、AP+2。さらにカードを1枚ドローする。不要札やお邪魔の処理に使える。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_exhaust_sange",
+    "name": "散華のフィナーレ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 30,
+    "effects": [
+      {
+        "type": "score_per_exhausted",
+        "value": 22
+      }
+    ],
+    "description": "スコア+30。このターンに除外されたカード1枚につき、追加でスコア+22。除外ビルドのフィニッシャー。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_exhaust_nova",
+    "name": "満開の超新星",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 95,
+    "exhaust": true,
+    "effects": [
+      {
+        "type": "mult_per_exhausted",
+        "value": 0.25
+      }
+    ],
+    "description": "除外。スコア+95。このターンに除外されたカード1枚につき、このカードのスコアの倍率が+0.25。切り札級のフィニッシャー。",
+    "rarity": "UR"
+  },
+  {
+    "id": "skill_curse_convert",
+    "name": "悪役の舞台",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 25,
+    "effects": [
+      {
+        "type": "score_per_curse",
+        "value": 30
+      }
+    ],
+    "description": "スコア+25。手札のお邪魔札1枚につき、追加でスコア+30。お邪魔を逆用するアピール。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_curse_drama",
+    "name": "悲劇のスター",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "visual",
+    "baseScore": 40,
+    "mentalGain": 8,
+    "effects": [
+      {
+        "type": "mult_per_curse",
+        "value": 0.35
+      }
+    ],
+    "description": "スコア+40。メンタル+8。手札のお邪魔札1枚につき、このカードのスコアの倍率が+0.35。お邪魔を逆用するエース。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_prep_baton",
+    "name": "バトンパス",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "effects": [
+      {
+        "type": "next_turn_ap",
+        "value": 1
+      },
+      {
+        "type": "next_turn_draw",
+        "value": 1
+      }
+    ],
+    "description": "次のターンの開始時にAP+1し、カードを1枚ドローする。次ターン準備のバトン。",
+    "rarity": "R"
+  },
+  {
+    "id": "skill_zero_mirror",
+    "name": "鏡面反射",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "drawCount": 1,
+    "effects": [
+      {
+        "type": "zero_cost_other_hand"
+      }
+    ],
+    "description": "このターン、手札の他のカードすべてがコスト0になる。さらにカードを1枚ドローする。",
+    "rarity": "SR"
+  },
+  {
+    "id": "skill_ur_grand_finale",
+    "name": "グランドフィナーレ",
+    "cost": 3,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 130,
+    "voltageGain": 20,
+    "standby": true,
+    "exhaust": true,
+    "description": "温存し、最後の大技として使用。除外。スコア+130し、ボルテージ+20。",
+    "rarity": "UR"
+  },
+  {
+    "id": "skill_token_atelier",
+    "name": "きらめきアトリエ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "きらめきドレスを2枚手札に生成する。手札上限超過分は捨て札へ。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "spawn_token",
+        "tokenId": "token_sparkle",
+        "count": 2,
+        "destination": "hand"
+      }
+    ]
+  },
+  {
+    "id": "skill_reshuffle_breeze",
+    "name": "セットリスト入替",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "focusGain": 6,
+    "description": "スタンバイ以外の手札をすべて捨て、同枚数引き直す。輝き+6。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "reshuffle_hand",
+        "drawMode": "same"
+      }
+    ]
+  },
+  {
+    "id": "skill_extend_stage",
+    "name": "広がるステージ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "このライブ中の手札上限を+2する（最大15）。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "extend_hand",
+        "value": 2
+      }
+    ],
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_blessing_veil",
+    "name": "祝福のヴェール",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "このターン、手札すべての消費APを-1する（最低0）。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "blessing_hand",
+        "value": 1,
+        "targetAttribute": "all"
+      }
+    ]
+  },
+  {
+    "id": "skill_mental_barrier",
+    "name": "メンタルバリア",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "メンタルバリア+20。1ドロー。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "mental_barrier",
+        "value": 20
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "skill_belief",
+    "name": "ビリーフ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "このターン、メンタル減少とスタミナ消費を無効化。輝き+6。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "belief"
+      },
+      {
+        "type": "focus",
+        "value": 6
+      }
+    ]
+  },
+  {
+    "id": "skill_high_tension",
+    "name": "ハイテンション突入",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 40,
+    "description": "ステージをハイテンションに切替。基礎点アピール付き。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "stage_mode",
+        "mode": "high_tension"
+      }
+    ]
+  },
+  {
+    "id": "skill_cool_enter",
+    "name": "クール突入",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "ステージをクールに切替。メンタル+12。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "stage_mode",
+        "mode": "cool"
+      },
+      {
+        "type": "mental",
+        "value": 12
+      }
+    ]
+  },
+  {
+    "id": "skill_mode_change",
+    "name": "モードチェンジ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "ハイテンション⇔クールを切り替える。1ドロー。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "stage_mode",
+        "mode": "toggle"
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "skill_imitation",
+    "name": "イミテーション",
+    "cost": 2,
+    "category": "support",
+    "attribute": "free",
+    "description": "アピールの半分を蓄積し、次ターン開始時に×2で放出する。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "imitation",
+        "trigger": "next_turn",
+        "absorbRate": 0.5,
+        "releaseMult": 2.0
+      }
+    ]
+  },
+  {
+    "id": "skill_part_jack",
+    "name": "パート・ジャック",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "現在ターンの注目パートをALLに書き換える。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "change_part",
+        "part": "all"
+      }
+    ]
+  },
+  {
+    "id": "skill_turn_attract",
+    "name": "ターン限定アトラクト",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "このターン終了まで、アピール倍率に+1.2する。",
+    "rarity": "R",
+    "effects": [
+      {
+        "type": "turn_mult_bonus",
+        "value": 1.2
+      }
+    ]
+  },
+  {
+    "id": "skill_boost_extension",
+    "name": "ブースト拡張",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "次に獲得するボルテージと輝きをそれぞれ×2する。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "next_voltage_mult",
+        "value": 2
+      },
+      {
+        "type": "next_focus_mult",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "id": "skill_aggressive_finale",
+    "name": "代償のフィナーレ",
+    "cost": 2,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 180,
+    "description": "超火力アピール。代償としてVolt-20・メンタル-15・次ターンAP-1。",
+    "rarity": "SR",
+    "effects": [
+      {
+        "type": "calm_down",
+        "value": 20
+      },
+      {
+        "type": "mental_cost",
+        "value": 15
+      },
+      {
+        "type": "next_turn_ap_loss",
+        "value": 1
+      }
+    ],
+    "upgradeStyle": "scale"
+  },
+  {
+    "id": "skill_heatup_anthem",
+    "name": "ヒートアップ",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "free",
+    "description": "このライブ中、毎ターン開始時にAP+1。",
+    "rarity": "UR",
+    "anthemEffect": {
+      "type": "turn_ap",
+      "value": 1
+    }
+  },
+  {
+    "id": "skill_v3_dress_wardrobe",
+    "name": "ドレス・ワードローブ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "手札にスパークルを2枚生成する。",
+    "rarity": "R",
+    "effects": [
+      { "type": "spawn_token", "tokenId": "token_sparkle", "count": 2, "destination": "hand" }
+    ]
+  },
+  {
+    "id": "skill_v3_cheer_parade",
+    "name": "チア・パレード",
+    "cost": 1,
+    "category": "voltage",
+    "attribute": "vocal",
+    "description": "ボルテージ+8。デッキにチアを3枚生成する。",
+    "rarity": "SR",
+    "voltageGain": 8,
+    "effects": [
+      { "type": "spawn_token", "tokenId": "token_cheer", "count": 3, "destination": "deck" }
+    ]
+  },
+  {
+    "id": "skill_v3_quick_shuffle",
+    "name": "クイック・シャッフル",
+    "cost": 0,
+    "category": "support",
+    "attribute": "dance",
+    "focusGain": 4,
+    "exhaust": true,
+    "description": "手札を同じ枚数でシャッフルし、輝き+4。使い切り。",
+    "rarity": "R",
+    "effects": [
+      { "type": "reshuffle_hand", "drawMode": "same" }
+    ]
+  },
+  {
+    "id": "skill_v3_anthem_extend",
+    "name": "アンセム・エクステンド",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "free",
+    "description": "手札上限+2。毎ターン開始時に追加で1枚ドローする。",
+    "rarity": "SR",
+    "anthemEffect": { "type": "turn_draw", "value": 1 },
+    "effects": [
+      { "type": "extend_hand", "value": 2 }
+    ]
+  },
+  {
+    "id": "skill_v3_blessing_chorus",
+    "name": "ブレス・コーラス",
+    "cost": 1,
+    "category": "support",
+    "attribute": "vocal",
+    "description": "手札内のボーカルスキルに祝福+1を付与し、1枚ドローする。",
+    "rarity": "SR",
+    "drawCount": 1,
+    "effects": [
+      { "type": "blessing_hand", "value": 1, "targetAttribute": "vocal" }
+    ]
+  },
+  {
+    "id": "skill_v3_part_jack_da",
+    "name": "パートジャックDa",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "dance",
+    "description": "今ターンのパートをダンスに強制変更し、45点のアピールを行う。",
+    "rarity": "R",
+    "baseScore": 45,
+    "effects": [
+      { "type": "change_part", "part": "dance" }
+    ]
+  },
+  {
+    "id": "skill_v3_calm_overdrive",
+    "name": "キャルム・オーバードライブ",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "description": "冷静を15消費し、95点のアピールを行う。今ターンのアピール倍率+0.6。",
+    "rarity": "SR",
+    "baseScore": 95,
+    "effects": [
+      { "type": "calm_down", "value": 15 },
+      { "type": "turn_mult_bonus", "value": 0.6 }
+    ]
+  },
+  {
+    "id": "skill_v3_aggressive_burst",
+    "name": "アグレッシブ・バースト",
+    "cost": 0,
+    "category": "appeal",
+    "attribute": "free",
+    "description": "メンタルを15消費し、次のターンのAPを1減らす代わりに、待機しながら120点の超火力アピールを行う。切り札級の一枚。",
+    "rarity": "UR",
+    "baseScore": 120,
+    "standby": true,
+    "effects": [
+      { "type": "mental_cost", "value": 15 },
+      { "type": "next_turn_ap_loss", "value": 1 }
+    ]
+  },
+  {
+    "id": "skill_v3_barrier_veil",
+    "name": "バリアーヴェール",
+    "cost": 1,
+    "category": "support",
+    "attribute": "visual",
+    "description": "輝き+6。精神ダメージ18を無効化する安定防御札。",
+    "rarity": "N",
+    "mentalGain": 6,
+    "effects": [
+      { "type": "mental_barrier", "value": 18 }
+    ]
+  },
+  {
+    "id": "skill_v3_belief_sprint",
+    "name": "ビリーフスプリント",
+    "cost": 1,
+    "category": "support",
+    "attribute": "dance",
+    "description": "信念で自傷とスタミナ消費を無効化し、カード1枚ドロー＆AP+1。攻めの起点。",
+    "rarity": "SR",
+    "drawCount": 1,
+    "apGain": 1,
+    "opening": true,
+    "effects": [
+      { "type": "belief" }
+    ]
+  },
+  {
+    "id": "skill_v3_mode_ignite",
+    "name": "モードイグニッション",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "vocal",
+    "description": "55点のアピールで高緊張モードへ。ボルテージ+6。",
+    "rarity": "R",
+    "baseScore": 55,
+    "voltageGain": 6,
+    "effects": [
+      { "type": "stage_mode", "mode": "high_tension" }
+    ]
+  },
+  {
+    "id": "skill_v3_mode_cool_breath",
+    "name": "クールブレス",
+    "cost": 1,
+    "category": "support",
+    "attribute": "visual",
+    "description": "クールモードへ切替。輝き+5相当の安定感と精神ダメージ15無効化、カード1枚ドロー。",
+    "rarity": "R",
+    "drawCount": 1,
+    "effects": [
+      { "type": "stage_mode", "mode": "cool" },
+      { "type": "mental_barrier", "value": 15 }
+    ]
+  },
+  {
+    "id": "skill_v3_mode_switch_dance",
+    "name": "スイッチダンス",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "dance",
+    "description": "50点のアピールでステージモードを切替。今ターンの倍率+60%。",
+    "rarity": "SR",
+    "baseScore": 50,
+    "effects": [
+      { "type": "stage_mode", "mode": "toggle" },
+      { "type": "turn_mult_bonus", "value": 0.6 }
+    ]
+  },
+  {
+    "id": "skill_v3_imitation_encore",
+    "name": "イミテーションアンコール",
+    "cost": 2,
+    "category": "support",
+    "attribute": "free",
+    "description": "最終ターンに溜めた輝きの70%を倍率2.6で解放する貯金切り札。使い切る。",
+    "rarity": "SR",
+    "exhaust": true,
+    "effects": [
+      { "type": "imitation", "trigger": "final_turn", "absorbRate": 0.7, "releaseMult": 2.6 }
+    ]
+  },
+  {
+    "id": "skill_v3_imitation_mirror",
+    "name": "ミラーイミテーション",
+    "cost": 1,
+    "category": "support",
+    "attribute": "visual",
+    "description": "輝き+5。次ターンに溜めた輝きの50%を倍率1.8で解放。",
+    "rarity": "R",
+    "mentalGain": 5,
+    "effects": [
+      { "type": "imitation", "trigger": "next_turn", "absorbRate": 0.5, "releaseMult": 1.8 }
+    ]
+  },
+  {
+    "id": "skill_v3_double_boost_part",
+    "name": "ダブルブーストパート",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "description": "全パートを一括変更し、次ターンのボルテージとフォーカスを2倍。使い切る万能セットアップ。",
+    "rarity": "UR",
+    "exhaust": true,
+    "effects": [
+      { "type": "change_part", "part": "all" },
+      { "type": "next_voltage_mult", "value": 2 },
+      { "type": "next_focus_mult", "value": 2 }
+    ]
+  },
+  {
+    "id": "curse_fatigue",
+    "name": "疲労",
+    "cost": 1,
+    "category": "curse",
+    "attribute": "free",
+    "exhaust": true,
+    "isCurse": true,
+    "description": "使用するとこのライブ中除外。効果なし。",
+    "color": "#6B7280",
+    "rarity": "N"
+  },
+  {
+    "id": "curse_anxiety",
+    "name": "不安",
+    "cost": 1,
+    "category": "curse",
+    "attribute": "free",
+    "exhaust": true,
+    "isCurse": true,
+    "description": "使用するとこのライブ中除外。効果なし。",
+    "color": "#4B5563",
+    "rarity": "N"
+  }
+]

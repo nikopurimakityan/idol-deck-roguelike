@@ -1,0 +1,57 @@
+[
+  {
+    "id": "boss_silence_hall",
+    "name": "静寂のホール",
+    "description": "音が吸い込まれていくホール。Voタグのカード基礎点が20減少する。",
+    "effects": [
+      { "type": "tag_base_penalty", "tag": "vocal", "value": 20 },
+      { "type": "clear_tokimeki_bonus", "value": 40 }
+    ]
+  },
+  {
+    "id": "boss_narrow_stage",
+    "name": "狭小ステージ",
+    "description": "足場が極端に狭い。1回のプレイで出せる最大枚数が4枚に制限される。",
+    "effects": [
+      { "type": "max_play_cards", "value": 4 },
+      { "type": "clear_tokimeki_bonus", "value": 45 }
+    ]
+  },
+  {
+    "id": "boss_tense_air",
+    "name": "張り詰めた空気",
+    "description": "緊張で息が詰まる。手札入れ替え回数が1回固定になる。",
+    "effects": [
+      { "type": "fixed_redraws", "value": 1 },
+      { "type": "clear_tokimeki_bonus", "value": 40 }
+    ]
+  },
+  {
+    "id": "boss_war_of_attrition",
+    "name": "消耗戦",
+    "description": "長いライブが続く。パフォーマンスするたびにスタミナが2減る。",
+    "effects": [
+      { "type": "action_stamina_cost", "value": 2 },
+      { "type": "clear_tokimeki_bonus", "value": 50 }
+    ]
+  },
+  {
+    "id": "boss_pressure",
+    "name": "プレッシャー",
+    "description": "観客の期待が重い。目標スコアが1.08倍になるが、突破時のトキメキが大きい。",
+    "effects": [
+      { "type": "target_score_rate", "value": 1.08 },
+      { "type": "clear_tokimeki_bonus", "value": 80 }
+    ]
+  },
+  {
+    "id": "boss_shadow_chorus",
+    "name": "影の合唱",
+    "description": "影が声を奪う。Vo基礎点-10に加え、行動ごとにスタミナ-3。",
+    "effects": [
+      { "type": "tag_base_penalty", "tag": "vocal", "value": 10 },
+      { "type": "action_stamina_cost", "value": 3 },
+      { "type": "clear_tokimeki_bonus", "value": 55 }
+    ]
+  }
+]

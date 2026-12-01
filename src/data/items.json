@@ -1,0 +1,68 @@
+[
+  {
+    "id": "item_sports_drink",
+    "name": "スポーツドリンク",
+    "cost": 15,
+    "description": "ライブ中にAPを+2する。",
+    "effects": [{ "type": "ap", "value": 2 }]
+  },
+  {
+    "id": "item_penlight_battery",
+    "name": "ペンライト電池",
+    "cost": 14,
+    "description": "ボルテージを+25する。",
+    "effects": [{ "type": "voltage", "value": 25 }]
+  },
+  {
+    "id": "item_mint_tablet",
+    "name": "ミントタブレット",
+    "cost": 16,
+    "description": "メンタル+25し、手札のお邪魔カードをすべて除外する。",
+    "effects": [
+      { "type": "mental", "value": 25 },
+      { "type": "exhaust_all_curses_in_hand" }
+    ]
+  },
+  {
+    "id": "item_script_check",
+    "name": "台本チェック",
+    "cost": 15,
+    "description": "山札から3枚ドローする。",
+    "effects": [{ "type": "draw", "value": 3 }]
+  },
+  {
+    "id": "item_mega_megaphone",
+    "name": "特大メガホン",
+    "cost": 18,
+    "description": "このターンのアピール最終スコア×1.5。",
+    "effects": [{ "type": "turn_score_mult", "value": 1.5 }]
+  },
+  {
+    "id": "item_first_aid",
+    "name": "救急セット",
+    "cost": 16,
+    "description": "いつでもスタミナを+30する。",
+    "effects": [{ "type": "stamina", "value": 30 }],
+    "usableOutsideLive": true
+  },
+  {
+    "id": "item_cheer_flag",
+    "name": "応援フラッグ",
+    "cost": 12,
+    "description": "ボルテージ+10とメンタル+10。",
+    "effects": [
+      { "type": "voltage", "value": 10 },
+      { "type": "mental", "value": 10 }
+    ]
+  },
+  {
+    "id": "item_quick_snack",
+    "name": "クイックスナック",
+    "cost": 13,
+    "description": "スタミナ+15とAP+1。",
+    "effects": [
+      { "type": "stamina", "value": 15 },
+      { "type": "ap", "value": 1 }
+    ]
+  }
+]

@@ -1,0 +1,2059 @@
+[
+  {
+    "id": "muse_honoka",
+    "name": "高坂穂乃果",
+    "color": "#F38500",
+    "group": "group_muse",
+    "attribute": "vocal",
+    "description": "μ'sのメンバー。属性はVo。",
+    "unit": "printemps",
+    "grade": "2年",
+    "tagline": "ファイトだよっ！ みんなで最高に楽しいライブにしよう！",
+    "uniqueSkill": {
+      "name": "ファイトだよっ！",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 65,
+      "voltageGain": 12,
+      "description": "65点アピールし、ボルテージ+12。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "muse_eli",
+    "name": "絢瀬絵里",
+    "color": "#7AEEFF",
+    "group": "group_muse",
+    "attribute": "dance",
+    "description": "μ'sのメンバー。属性はDa。",
+    "unit": "bibi",
+    "grade": "3年",
+    "tagline": "任せて。このライブは、完璧に仕上げます。",
+    "uniqueSkill": {
+      "name": "生徒会長の指揮",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "free",
+      "baseScore": 40,
+      "voltageGain": 18,
+      "focusGain": 8,
+      "description": "40点アピールし、ボルテージ+18・フォーカス+8。",
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "muse_kotori",
+    "name": "南ことり",
+    "color": "#CEBFBF",
+    "group": "group_muse",
+    "attribute": "visual",
+    "description": "μ'sのメンバー。属性はVi。",
+    "unit": "printemps",
+    "grade": "2年",
+    "tagline": "衣装、全部手作りしたの〜！ 。",
+    "uniqueSkill": {
+      "name": "手縫いの応援",
+      "cost": 1,
+      "category": "support",
+      "attribute": "visual",
+      "drawCount": 2,
+      "mentalGain": 15,
+      "description": "カードを2枚引き、メンタル+15。"
+    }
+  },
+  {
+    "id": "muse_umi",
+    "name": "園田海未",
+    "color": "#1769FF",
+    "group": "group_muse",
+    "attribute": "vocal",
+    "description": "μ'sのメンバー。属性はVo。",
+    "unit": "lily_white",
+    "grade": "2年",
+    "tagline": "矢はすでに放たれました。観客の心まで。",
+    "uniqueSkill": {
+      "name": "的を射ぬ一弓",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "free",
+      "baseScore": 45,
+      "focusGain": 10,
+      "description": "45点アピールし、フォーカス+10。次のターンのAP+1・アピール倍率×1.6。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 1
+        },
+        {
+          "type": "next_appeal_mult",
+          "value": 1.6
+        }
+      ]
+    }
+  },
+  {
+    "id": "muse_rin",
+    "name": "星空凛",
+    "color": "#FFF832",
+    "group": "group_muse",
+    "attribute": "dance",
+    "description": "μ'sのメンバー。属性はDa。",
+    "unit": "lily_white",
+    "grade": "1年",
+    "tagline": "凛、やるにゃ！ 大音量でいこ！",
+    "uniqueSkill": {
+      "name": "フルパワー連発",
+      "cost": 0,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 28,
+      "voltageGain": 4,
+      "description": "28点アピールし、ボルテージ+4。このターン使用したカード1枚につき追加で5点。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "muse_maki",
+    "name": "西木野真姫",
+    "color": "#FF503E",
+    "group": "group_muse",
+    "attribute": "visual",
+    "description": "μ'sのメンバー。属性はVi。",
+    "unit": "bibi",
+    "grade": "1年",
+    "tagline": "この曲は、私が作ります。もっとときめくメロディを。",
+    "uniqueSkill": {
+      "name": "作曲家の六感",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 50,
+      "voltageGain": 14,
+      "description": "50点アピールし、ボルテージ+14。手札の別カード1枚のコストを0にする。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        }
+      ]
+    }
+  },
+  {
+    "id": "muse_nozomi",
+    "name": "東條希",
+    "color": "#C455F6",
+    "group": "group_muse",
+    "attribute": "vocal",
+    "description": "μ'sのメンバー。属性はVo。",
+    "unit": "lily_white",
+    "grade": "3年",
+    "tagline": "未来は……見えるんよ。みんな、一緒に進も。",
+    "uniqueSkill": {
+      "name": "女神の導き",
+      "cost": 1,
+      "category": "focus",
+      "attribute": "free",
+      "mentalGain": 12,
+      "description": "メンタル+12。次のターンのドロー+1。お邪魔カード1枚につき、このターンのアピール倍率+0.1。",
+      "effects": [
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        },
+        {
+          "type": "mult_per_curse",
+          "value": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "muse_hanayo",
+    "name": "小泉花陽",
+    "color": "#6AE673",
+    "group": "group_muse",
+    "attribute": "dance",
+    "description": "μ'sのメンバー。属性はDa。",
+    "unit": "printemps",
+    "grade": "1年",
+    "tagline": "みんなの笑顔が、いちばんきれいです！ 応援します！",
+    "uniqueSkill": {
+      "name": "アイドル愛の拍手",
+      "cost": 1,
+      "category": "support",
+      "attribute": "visual",
+      "mentalGain": 20,
+      "apGain": 1,
+      "voltageGain": 5,
+      "description": "メンタル+20・AP+1し、コツコツとボルテージ+5。"
+    }
+  },
+  {
+    "id": "muse_nico",
+    "name": "矢澤にこ",
+    "color": "#FF4F91",
+    "group": "group_muse",
+    "attribute": "visual",
+    "description": "μ'sのメンバー。属性はVi。",
+    "unit": "bibi",
+    "grade": "3年",
+    "tagline": "銀河系ナンバーワンアイドル、にこにーだよ！ ",
+    "uniqueSkill": {
+      "name": "銀河級ハイテンション",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 95,
+      "voltageGain": 8,
+      "description": "95点アピールし、ボルテージ+8。手札の別カード1枚を除外して20点を追加。ライブ中除外したカード1枚につきアピール倍率+0.1。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 20
+        },
+        {
+          "type": "mult_per_exhausted",
+          "value": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_chika",
+    "name": "高海千歌",
+    "color": "#FF9547",
+    "group": "group_aqours",
+    "attribute": "vocal",
+    "description": "Aqoursのメンバー。属性はVo。",
+    "unit": "cyaron",
+    "grade": "2年",
+    "tagline": "0から1へ！ みんなで一緒に輝こう！",
+    "uniqueSkill": {
+      "name": "0から1へ",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "vocal",
+      "baseScore": 45,
+      "voltageGain": 18,
+      "description": "45点アピールし、ボルテージ+18。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "aqours_riko",
+    "name": "桜内梨子",
+    "color": "#FF9EAC",
+    "group": "group_aqours",
+    "attribute": "dance",
+    "description": "Aqoursのメンバー。属性はDa。",
+    "unit": "guilty_kiss",
+    "grade": "2年",
+    "tagline": "あなたの心を、一曲に紡ぎたい。",
+    "uniqueSkill": {
+      "name": "共鳴するプレリュード",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "focusGain": 8,
+      "description": "フォーカス+8し、手札の別カード1枚のコストを0にする。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_kanan",
+    "name": "松浦果南",
+    "color": "#27C1B7",
+    "group": "group_aqours",
+    "attribute": "visual",
+    "description": "Aqoursのメンバー。属性はVi。",
+    "unit": "azalea",
+    "grade": "3年",
+    "tagline": "深く潜れ！ 光は自分の手で掴むもの。",
+    "uniqueSkill": {
+      "name": "ディープブルーダイブ",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 80,
+      "voltageGain": 4,
+      "staminaCost": 8,
+      "description": "80点アピールし、ボルテージ+4。スタミナ-8。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "aqours_dia",
+    "name": "黒澤ダイヤ",
+    "color": "#DB0839",
+    "group": "group_aqours",
+    "attribute": "vocal",
+    "description": "Aqoursのメンバー。属性はVo。",
+    "unit": "azalea",
+    "grade": "3年",
+    "tagline": "完璧は最高の褒め言葉。",
+    "uniqueSkill": {
+      "name": "パーフェクトプラン",
+      "cost": 2,
+      "category": "focus",
+      "attribute": "visual",
+      "focusGain": 14,
+      "description": "フォーカス+14し、次ターンのアピール倍率が×1.7になる。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.7
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_you",
+    "name": "渡辺曜",
+    "color": "#66C0FF",
+    "group": "group_aqours",
+    "attribute": "dance",
+    "description": "Aqoursのメンバー。属性はDa。",
+    "unit": "cyaron",
+    "grade": "2年",
+    "tagline": "全速前進！ ヨーソロー！",
+    "uniqueSkill": {
+      "name": "フルスピードスプラッシュ",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 38,
+      "drawCount": 1,
+      "description": "38点アピールし、カードを1枚ドローする。このターン使用した枚数×0.15が倍率に加算される。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.15
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_yoshiko",
+    "name": "津島善子",
+    "color": "#C1CAD4",
+    "group": "group_aqours",
+    "attribute": "visual",
+    "description": "Aqoursのメンバー。属性はVi。",
+    "unit": "guilty_kiss",
+    "grade": "1年",
+    "tagline": "リトルデーモン、いたずらよ！",
+    "uniqueSkill": {
+      "name": "リトルデーモンのいたずら",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "vocal",
+      "baseScore": 48,
+      "voltageGain": 10,
+      "exhaust": true,
+      "description": "48点アピールし、ボルテージ+10。使用後にこのスキルは除外される。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "score_per_curse",
+          "value": 8
+        },
+        {
+          "type": "mult_per_exhausted",
+          "value": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_hanamaru",
+    "name": "国木田花丸",
+    "color": "#FFD010",
+    "group": "group_aqours",
+    "attribute": "vocal",
+    "description": "Aqoursのメンバー。属性はVo。",
+    "unit": "azalea",
+    "grade": "1年",
+    "tagline": "物語のページには、必ず光があるずら。",
+    "uniqueSkill": {
+      "name": "次の章へ",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "mentalGain": 18,
+      "focusGain": 4,
+      "description": "メンタル+18・輝き+4し、次ターンのドロー枚数が+2になる。",
+      "effects": [
+        {
+          "type": "next_turn_draw",
+          "value": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "aqours_mari",
+    "name": "小原鞠莉",
+    "color": "#C252C6",
+    "group": "group_aqours",
+    "attribute": "dance",
+    "description": "Aqoursのメンバー。属性はDa。",
+    "unit": "guilty_kiss",
+    "grade": "3年",
+    "tagline": "ルールを超えて輝くのが、私のスタイル。",
+    "uniqueSkill": {
+      "name": "シャイニースパーク",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 115,
+      "voltageGain": 20,
+      "description": "115点アピールし、ボルテージ+20。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "aqours_ruby",
+    "name": "黒澤ルビィ",
+    "color": "#FF6FBE",
+    "group": "group_aqours",
+    "attribute": "visual",
+    "description": "Aqoursのメンバー。属性はVi。",
+    "unit": "cyaron",
+    "grade": "1年",
+    "tagline": "今日も全力で！がんばルビィ！ ",
+    "uniqueSkill": {
+      "name": "がんばルビィ",
+      "cost": 0,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 35,
+      "description": "35点アピールする。このターン使用した枚数×6がスコアに加算される。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_ayumu",
+    "name": "上原歩夢",
+    "color": "#ED7D95",
+    "group": "group_nijigasaki",
+    "attribute": "vocal",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。",
+    "unit": "azuna",
+    "grade": "2年",
+    "tagline": "一歩ずつでも、あなたと一緒に夢を叶えたい！",
+    "uniqueSkill": {
+      "name": "夢の一歩",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 70,
+      "focusGain": 8,
+      "description": "70点アピールし、輝き+8。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "niji_kasumi",
+    "name": "中須かすみ",
+    "color": "#E7D600",
+    "group": "group_nijigasaki",
+    "attribute": "dance",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。",
+    "unit": "qu4rtz",
+    "grade": "1年",
+    "tagline": "ふふっ、いっしょに遊びますか～？",
+    "uniqueSkill": {
+      "name": "いたずらトリック",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 50,
+      "description": "50点アピール。手札の別カード1枚が0コスト化し、このターン使用したカード1枚につき+8点。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "score_per_cards_played",
+          "value": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_shizuku",
+    "name": "桜坂しずく",
+    "color": "#01B7ED",
+    "group": "group_nijigasaki",
+    "attribute": "visual",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。",
+    "unit": "azuna",
+    "grade": "1年",
+    "tagline": "次の舞台を、今から準備しましょう。",
+    "uniqueSkill": {
+      "name": "憑依の幕開け",
+      "cost": 1,
+      "category": "focus",
+      "attribute": "free",
+      "focusGain": 14,
+      "description": "輝き+14し、次ターンのアピール倍率×1.8。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.8
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_karin",
+    "name": "朝香果林",
+    "color": "#485EC6",
+    "group": "group_nijigasaki",
+    "attribute": "vocal",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。",
+    "unit": "diverdiva",
+    "grade": "3年",
+    "tagline": "視線、私に集めて。",
+    "uniqueSkill": {
+      "name": "独走ランウェイ",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 120,
+      "description": "120点アピール。手札の別カード1枚を除外すると+35点。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 35
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_ai",
+    "name": "宮下愛",
+    "color": "#FF5800",
+    "group": "group_nijigasaki",
+    "attribute": "dance",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。",
+    "unit": "diverdiva",
+    "grade": "2年",
+    "tagline": "ギャルな愛、全力で！",
+    "uniqueSkill": {
+      "name": "ダジャレコンボ",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "free",
+      "baseScore": 40,
+      "voltageGain": 14,
+      "description": "40点アピールし、ボルテージ+14。このターン使用したカード1枚につき倍率+0.1。お邪魔1枚につき倍率+0.08。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.1
+        },
+        {
+          "type": "mult_per_curse",
+          "value": 0.08
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_kanata",
+    "name": "近江彼方",
+    "color": "#A664A0",
+    "group": "group_nijigasaki",
+    "attribute": "visual",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。",
+    "unit": "qu4rtz",
+    "grade": "3年",
+    "tagline": "ゆっくり休んで、また明日ね～。",
+    "uniqueSkill": {
+      "name": "お昼寝の恩恵",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "mentalGain": 10,
+      "description": "メンタル+10し、次ターンAP+2・ドロー数+1。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 2
+        },
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_setsuna",
+    "name": "優木せつ菜",
+    "color": "#D81C2F",
+    "group": "group_nijigasaki",
+    "attribute": "vocal",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。",
+    "unit": "azuna",
+    "grade": "2年",
+    "tagline": "大好き、全力でぶつけます！",
+    "uniqueSkill": {
+      "name": "大好きの爆発",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 130,
+      "voltageGain": 25,
+      "staminaCost": 15,
+      "exhaust": true,
+      "description": "スタミナ-15で130点アピールし、ボルテージ+25。ライブ中に除外したカード1枚につき+18点。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "score_per_exhausted",
+          "value": 18
+        }
+      ]
+    }
+  },
+  {
+    "id": "niji_emma",
+    "name": "エマ・ヴェルデ",
+    "color": "#84C36E",
+    "group": "group_nijigasaki",
+    "attribute": "dance",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。",
+    "unit": "qu4rtz",
+    "grade": "3年",
+    "tagline": "ほっと一息、みんなでぽかぽかしようね♪",
+    "uniqueSkill": {
+      "name": "ぽかぽかエール",
+      "cost": 1,
+      "category": "support",
+      "attribute": "vocal",
+      "mentalGain": 20,
+      "focusGain": 8,
+      "description": "メンタル+20、輝き+8。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "niji_rina",
+    "name": "天王寺璃奈",
+    "color": "#9CA5B9",
+    "group": "group_nijigasaki",
+    "attribute": "visual",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。",
+    "unit": "qu4rtz",
+    "grade": "1年",
+    "tagline": "璃奈ちゃんボード記録中！次の一手、分析！",
+    "uniqueSkill": {
+      "name": "璃奈ちゃんボード・解析",
+      "cost": 1,
+      "category": "focus",
+      "attribute": "free",
+      "drawCount": 1,
+      "focusGain": 3,
+      "description": "カードを1枚ドローし、輝き+3。手札の別カード1枚のコストを0にする。",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "niji_shioriko",
+    "name": "三船栞子",
+    "color": "#37B484",
+    "group": "group_nijigasaki",
+    "attribute": "vocal",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。",
+    "unit": "r3birth",
+    "grade": "1年",
+    "tagline": "生徒会長として、デッキも学園も整然と。",
+    "uniqueSkill": {
+      "name": "生徒会・適正配分",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "description": "手札のカード1枚を除外してスコア+50。ライブ中除外したカード1枚につき追加でスコア+18。",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 50
+        },
+        {
+          "type": "score_per_exhausted",
+          "value": 18
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "niji_mia",
+    "name": "ミア・テイラー",
+    "color": "#A99E98",
+    "group": "group_nijigasaki",
+    "attribute": "dance",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。",
+    "unit": "r3birth",
+    "grade": "3年",
+    "tagline": "ボクの新しい曲、聴いてくれる？",
+    "uniqueSkill": {
+      "name": "天才作曲家の旋律",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "apGain": 2,
+      "description": "AP+2。手札の別カード1枚のコストを0にし、このターン使用したカード1枚につき倍率+0.1。",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.1
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "niji_lanzhu",
+    "name": "鍾嵐珠",
+    "color": "#F8C8C4",
+    "group": "group_nijigasaki",
+    "attribute": "visual",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。",
+    "unit": "r3birth",
+    "grade": "2年",
+    "tagline": "孤高の頂点に立つのは、私。",
+    "uniqueSkill": {
+      "name": "孤高の覇者",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 155,
+      "staminaCost": 12,
+      "description": "スコア+155、スタミナ-12。お邪魔カード1枚につき倍率+0.25。",
+      "effects": [
+        {
+          "type": "mult_per_curse",
+          "value": 0.25
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "niji_yu",
+    "name": "高咲侑",
+    "color": "#1D1D1D",
+    "group": "group_nijigasaki",
+    "attribute": "vocal",
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。",
+    "grade": "2年",
+    "tagline": "音楽で、みんなをトキメかせたい！",
+    "uniqueSkill": {
+      "name": "トキメキの起点",
+      "cost": 2,
+      "category": "voltage",
+      "attribute": "free",
+      "voltageGain": 30,
+      "description": "ボルテージ+30。次のアピール倍率×1.8。",
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.8
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_kanon",
+    "name": "澁谷かのん",
+    "color": "#FF7F27",
+    "group": "group_liella",
+    "attribute": "vocal",
+    "description": "Liella!のメンバー。属性はVo。",
+    "unit": "catChu",
+    "grade": "3年",
+    "tagline": "みんなの歌で繋いでいこう！",
+    "uniqueSkill": {
+      "name": "始まりは私の空",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 55,
+      "voltageGain": 10,
+      "focusGain": 6,
+      "description": "55点アピールし、ボルテージ+10、輝き+6。歌の力でみんなを巻き込む。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_keke",
+    "name": "唐可可",
+    "color": "#A0FFF9",
+    "group": "group_liella",
+    "attribute": "dance",
+    "description": "Liella!のメンバー。属性はDa。",
+    "unit": "kaleidoscore",
+    "grade": "3年",
+    "tagline": "スクールアイドルへの愛を全部出せば、きっと！",
+    "uniqueSkill": {
+      "name": "全開カレイドスコープ",
+      "cost": 2,
+      "category": "support",
+      "attribute": "free",
+      "drawCount": 2,
+      "apGain": 1,
+      "voltageGain": 8,
+      "description": "カードを2枚ドローし、AP+1、ボルテージ+8。このターン使用したカード1枚につき倍率が0.15ずつ上昇する。",
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.15
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_chisato",
+    "name": "嵐千砂都",
+    "color": "#FF6E90",
+    "group": "group_liella",
+    "attribute": "visual",
+    "description": "Liella!のメンバー。属性はVi。",
+    "unit": "5yncri5e",
+    "grade": "3年",
+    "tagline": "丸いものはかわいい！みんなもマル！",
+    "uniqueSkill": {
+      "name": "まるまるアンコール",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 50,
+      "focusGain": 6,
+      "description": "50点アピールし、輝き+6。このターン使用したカード1枚につき追加で18点のスコアを獲得する。",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 18
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_sumire",
+    "name": "平安名すみれ",
+    "color": "#74F466",
+    "group": "group_liella",
+    "attribute": "vocal",
+    "description": "Liella!のメンバー。属性はVo。",
+    "unit": "catChu",
+    "grade": "3年",
+    "tagline": "ここ私たちのステージ！ショーで観客を魅了！",
+    "uniqueSkill": {
+      "name": "ギャラクシー・ショータイム",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 85,
+      "voltageGain": 10,
+      "focusGain": 14,
+      "description": "85点アピールし、ボルテージ+10、輝き+14。手札の別カード1枚を除外してスコア+40を得る。ライブ中の除外数1つにつき倍率が0.2、お邪魔1枚につき0.1ずつ上昇する。",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 40
+        },
+        {
+          "type": "mult_per_exhausted",
+          "value": 0.2
+        },
+        {
+          "type": "mult_per_curse",
+          "value": 0.1
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_ren",
+    "name": "葉月恋",
+    "color": "#0000A0",
+    "group": "group_liella",
+    "attribute": "dance",
+    "description": "Liella!のメンバー。属性はDa。",
+    "unit": "kaleidoscore",
+    "grade": "3年",
+    "tagline": "品格と秩序で、みんなを最高の瞬間へ導きます。",
+    "uniqueSkill": {
+      "name": "品位あるアンコール",
+      "cost": 1,
+      "category": "support",
+      "attribute": "vocal",
+      "mentalGain": 18,
+      "description": "メンタル+18。次のターンにAP+1、ドロー数+1する。",
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 1
+        },
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "liella_kinako",
+    "name": "桜小路きな子",
+    "color": "#FFF442",
+    "group": "group_liella",
+    "attribute": "visual",
+    "description": "Liella!のメンバー。属性はVi。",
+    "unit": "5yncri5e",
+    "grade": "2年",
+    "tagline": "北海道の広い大地から、お届けっす！",
+    "uniqueSkill": {
+      "name": "雪国の約束",
+      "cost": 0,
+      "category": "focus",
+      "attribute": "free",
+      "focusGain": 9,
+      "drawCount": 1,
+      "description": "輝き+9し、カードを1枚ドローする。コストなしでコツコツと育つ力。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_mei",
+    "name": "米女メイ",
+    "color": "#FF3535",
+    "group": "group_liella",
+    "attribute": "vocal",
+    "description": "Liella!のメンバー。属性はVo。",
+    "unit": "catChu",
+    "grade": "2年",
+    "tagline": "うるせぇっ！ 誰よりも熱いステージにしてやる！",
+    "uniqueSkill": {
+      "name": "全力ストレートビート",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 115,
+      "voltageGain": 12,
+      "staminaCost": 8,
+      "description": "スタミナを8消費し、115点アピール＆ボルテージ+12。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_shiki",
+    "name": "若菜四季",
+    "color": "#B2FFDD",
+    "group": "group_liella",
+    "attribute": "dance",
+    "description": "Liella!のメンバー。属性はDa。",
+    "unit": "5yncri5e",
+    "grade": "2年",
+    "tagline": "仮説、実験、結論。私のスクールアイドル論を証明！",
+    "uniqueSkill": {
+      "name": "実験No.ゼロ",
+      "cost": 2,
+      "category": "support",
+      "attribute": "free",
+      "voltageGain": 8,
+      "description": "ボルテージ+8。手札の別カード1枚を除外してAP+2を得られる。ライブ中の除外数1つにつき追加で15点のスコアを獲得する。",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "ap",
+          "value": 2
+        },
+        {
+          "type": "score_per_exhausted",
+          "value": 15
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "liella_natsumi",
+    "name": "鬼塚夏美",
+    "color": "#FF51C4",
+    "group": "group_liella",
+    "attribute": "visual",
+    "description": "Liella!のメンバー。属性はVi。",
+    "unit": "5yncri5e",
+    "grade": "2年",
+    "tagline": "ライブ配信中！オニナッツチャンネル！",
+    "uniqueSkill": {
+      "name": "配信フルスロットル",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 60,
+      "voltageGain": 8,
+      "description": "60点アピールし、ボルテージ+8。このターン使用したカード1枚につき追加で20点のスコアを獲得し、倍率が0.15ずつ上昇する。",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 20
+        },
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.15
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_margarete",
+    "name": "ウィーン・マルガレーテ",
+    "color": "#E49DFD",
+    "group": "group_liella",
+    "attribute": "vocal",
+    "description": "Liella!のメンバー。属性はVo。",
+    "unit": "kaleidoscore",
+    "grade": "1年",
+    "tagline": "私のステージは、私にふさわしいもの。",
+    "uniqueSkill": {
+      "name": "プライド・アンコール",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 70,
+      "focusGain": 6,
+      "description": "70点アピールし、輝き+6。次のアピールの倍率が1.8倍になる。",
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.8
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "liella_tomari",
+    "name": "鬼塚冬毬",
+    "color": "#76DDDF",
+    "group": "group_liella",
+    "attribute": "dance",
+    "description": "Liella!のメンバー。属性はDa。",
+    "unit": "5yncri5e",
+    "grade": "1年",
+    "tagline": "最適化すれば、すべてはもっと良くなる。アグリーです。",
+    "uniqueSkill": {
+      "name": "最適化の方程式",
+      "cost": 2,
+      "category": "support",
+      "attribute": "free",
+      "focusGain": 6,
+      "description": "輝き+6。手札の別カード1枚のコストを0にする。さらに手札の別カード1枚を除外してAP+1を得られる。",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "exhaust_other",
+          "reward": "ap",
+          "value": 1
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "hasu_kaho",
+    "name": "日野下花帆",
+    "color": "#F8B500",
+    "group": "group_hasunosora",
+    "attribute": "vocal",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。",
+    "unit": "cerise_bouquet",
+    "grade": "その他",
+    "generation": "103期",
+    "tagline": "みんなで一緒に花咲こう！ 私の全力、届けるよ！",
+    "uniqueSkill": {
+      "name": "花咲くブレイクスルー",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 65,
+      "voltageGain": 12,
+      "focusGain": 6,
+      "description": "65点アピールし、ボルテージ+12、輝き+6。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_sayaka",
+    "name": "村野さやか",
+    "color": "#5383C3",
+    "group": "group_hasunosora",
+    "attribute": "dance",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。",
+    "unit": "dolce",
+    "grade": "その他",
+    "generation": "103期",
+    "tagline": "一歩ずつ、確実に。滑らかに飛べるまで練習を。",
+    "uniqueSkill": {
+      "name": "確実なグライド",
+      "cost": 2,
+      "category": "support",
+      "attribute": "dance",
+      "mentalGain": 18,
+      "description": "メンタル+18。次のターンAP+2、ドロー数+1になる。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 2
+        },
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "hasu_kozue",
+    "name": "乙宗梢",
+    "color": "#68BE8D",
+    "group": "group_hasunosora",
+    "attribute": "visual",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。",
+    "unit": "cerise_bouquet",
+    "grade": "その他",
+    "generation": "102期",
+    "tagline": "花の優しさと気品で、みんなと夢の舞台へ。",
+    "uniqueSkill": {
+      "name": "優雅なエスコート",
+      "cost": 2,
+      "category": "focus",
+      "attribute": "vocal",
+      "voltageGain": 8,
+      "focusGain": 14,
+      "description": "ボルテージ+8、輝き+14。次にアピールしたカードの得点を1.6倍にする。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.6
+        }
+      ]
+    }
+  },
+  {
+    "id": "hasu_tsuzuri",
+    "name": "夕霧綴理",
+    "color": "#BA2636",
+    "group": "group_hasunosora",
+    "attribute": "vocal",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。",
+    "unit": "dolce",
+    "grade": "その他",
+    "generation": "102期",
+    "tagline": "ボクの直感、。このダンスで。",
+    "uniqueSkill": {
+      "name": "直感的エクスプロージョン",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 92,
+      "voltageGain": 8,
+      "focusGain": 4,
+      "description": "92点アピールし、ボルテージ+8。その後手札のカード1枚を除外してスコア+25を得る。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 25
+        }
+      ]
+    }
+  },
+  {
+    "id": "hasu_rurino",
+    "name": "大沢瑠璃乃",
+    "color": "#E7609E",
+    "group": "group_hasunosora",
+    "attribute": "dance",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。",
+    "unit": "miracos",
+    "grade": "その他",
+    "generation": "103期",
+    "tagline": "何があっても！ 全充電でいこ！",
+    "uniqueSkill": {
+      "name": "フルチャージ・アンコール",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 55,
+      "voltageGain": 8,
+      "focusGain": 4,
+      "description": "55点アピールし、ボルテージ+8。このターン使用したカード1枚につきスコア+12、お邪魔1枚につき倍率×(1.0)加算の代わりに×1.1倍される。",
+      "upgradeStyle": "cost_down",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 12
+        },
+        {
+          "type": "mult_per_curse",
+          "value": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "hasu_megumi",
+    "name": "藤島慈",
+    "color": "#C8C2C6",
+    "group": "group_hasunosora",
+    "attribute": "visual",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。",
+    "unit": "miracos",
+    "grade": "その他",
+    "generation": "102期",
+    "tagline": "みんな笑顔になっちゃえ！ このステージは私の遊び場！",
+    "uniqueSkill": {
+      "name": "ノンストップ・ショータイム",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "apGain": 2,
+      "drawCount": 1,
+      "description": "AP+2し、カードを1枚引く。さらに手札の別のカード1枚のコストを0にする。",
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hasu_ginko",
+    "name": "百生吟子",
+    "color": "#A2D7DD",
+    "group": "group_hasunosora",
+    "attribute": "vocal",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。",
+    "unit": "cerise_bouquet",
+    "grade": "3年",
+    "generation": "104期",
+    "tagline": "伝統を胸に、新しい一針を縫い上げてみせます。",
+    "uniqueSkill": {
+      "name": "伝統と革新の刺繍",
+      "cost": 1,
+      "category": "focus",
+      "attribute": "visual",
+      "baseScore": 45,
+      "focusGain": 12,
+      "effects": [
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        }
+      ],
+      "description": "45点アピール、輝き+12。次のターンのドロー+1。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_kosuzu",
+    "name": "徒町小鈴",
+    "color": "#FAD764",
+    "group": "group_hasunosora",
+    "attribute": "dance",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。",
+    "unit": "dolce",
+    "grade": "3年",
+    "generation": "104期",
+    "tagline": "全力で挑むから、ちぇすとー！！",
+    "uniqueSkill": {
+      "name": "全開チェストアタック",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 105,
+      "voltageGain": 22,
+      "staminaCost": 12,
+      "description": "105点アピール、ボルテージ+22。スタミナを12消費する。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_hime",
+    "name": "安養寺姫芽",
+    "color": "#9D8DE2",
+    "group": "group_hasunosora",
+    "attribute": "visual",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。",
+    "unit": "miracos",
+    "grade": "3年",
+    "generation": "104期",
+    "tagline": "コンボスピードが勝利の鍵！カットなしで突っ走るよ！",
+    "uniqueSkill": {
+      "name": "スピードランコンボ",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 40,
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "score_per_cards_played",
+          "value": 15
+        }
+      ],
+      "description": "40点アピール。手札の別カード1枚をコスト0化し、このターン使用したカード1枚につき+15点。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_ceras",
+    "name": "セラス・柳田・リリエンフェルト",
+    "color": "#F56455",
+    "group": "group_hasunosora",
+    "attribute": "vocal",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。",
+    "unit": "dolce",
+    "grade": "2年",
+    "generation": "105期",
+    "tagline": "障害が積まれてるほど、私の炎は赫く燃えるの。",
+    "uniqueSkill": {
+      "name": "灼熱のコア",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "free",
+      "voltageGain": 18,
+      "effects": [
+        {
+          "type": "mult_per_curse",
+          "value": 0.15
+        }
+      ],
+      "description": "ボルテージ+18。お邪魔カード1枚につきアピール倍率+0.15される。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_izumi",
+    "name": "桂城泉",
+    "color": "#1EBECD",
+    "group": "group_hasunosora",
+    "attribute": "dance",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。",
+    "unit": "tasogareno_rinkou",
+    "grade": "3年",
+    "generation": "104期",
+    "tagline": "余計なものはすべてノイズ。舞台を、私の色で染めてあげる。",
+    "uniqueSkill": {
+      "name": "孤高のソリスト",
+      "cost": 1,
+      "category": "support",
+      "attribute": "visual",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 50
+        },
+        {
+          "type": "score_per_exhausted",
+          "value": 20
+        }
+      ],
+      "description": "手札の別カード1枚を除外して+50点。ライブ中に除外されたカード1枚につき+20点を獲得する。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_mica",
+    "name": "錦上マイカ",
+    "color": "#FF9900",
+    "group": "group_hasunosora",
+    "attribute": "visual",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。",
+    "unit": "cerise_bouquet",
+    "grade": "1年",
+    "generation": "106期",
+    "tagline": "笑顔、私にできるの…？",
+    "uniqueSkill": {
+      "name": "輝きのスターダスト",
+      "cost": 2,
+      "category": "focus",
+      "attribute": "visual",
+      "baseScore": 55,
+      "focusGain": 16,
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        }
+      ],
+      "description": "55点アピール、輝き+16。手札の別カード1枚をコスト0化する。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "hasu_aoi",
+    "name": "令沢葵",
+    "color": "#EEFBC3",
+    "group": "group_hasunosora",
+    "attribute": "vocal",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。",
+    "unit": "miracos",
+    "grade": "1年",
+    "generation": "106期",
+    "tagline": "止まったら負け！最後まで走り抜けるよ！",
+    "uniqueSkill": {
+      "name": "フルスロットルテンポ",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 35,
+      "drawCount": 2,
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.12
+        }
+      ],
+      "description": "35点アピール、カードを2枚ドロー。このターン使用したカード1枚につきアピール倍率+0.12される。",
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "hasu_mion",
+    "name": "紫輪みおん",
+    "color": "#6461BF",
+    "group": "group_hasunosora",
+    "attribute": "dance",
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。",
+    "grade": "1年",
+    "generation": "106期",
+    "tagline": "みんなのいいところ、全部拾って届けちゃうみお！",
+    "uniqueSkill": {
+      "name": "フリースピリット・サポーター",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "apGain": 2,
+      "mentalGain": 20,
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 1
+        }
+      ],
+      "description": "AP+2、メンタル+20。次のターンのAP+1する。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_rurika",
+    "name": "ルリカ",
+    "color": "#73B8E2",
+    "group": "group_musical",
+    "attribute": "vocal",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。",
+    "unit": "tsubakisakuhana",
+    "grade": "2年",
+    "tagline": "憧れのステージへ、私たちの歌を響かせよう！",
+    "uniqueSkill": {
+      "name": "未完成ドリーム！",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 65,
+      "voltageGain": 12,
+      "description": "65点アピールし、ボルテージ+12。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_yuzuha",
+    "name": "ユズハ",
+    "color": "#EFEFEF",
+    "group": "group_musical",
+    "attribute": "dance",
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。",
+    "unit": "tsubakisakuhana",
+    "grade": "2年",
+    "tagline": "どんなときでも、みんなのステージを守る。",
+    "uniqueSkill": {
+      "name": "確かな支え",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "mentalGain": 20,
+      "drawCount": 1,
+      "description": "メンタル+20し、カードを1枚引く。手札の別カード1枚を除外するとAP+2。",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "ap",
+          "value": 2
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_yukino",
+    "name": "ユキノ",
+    "color": "#F58220",
+    "group": "group_musical",
+    "attribute": "visual",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。",
+    "unit": "tsubakisakuhana",
+    "grade": "1年",
+    "tagline": "今蓄えた努力は、必ず明日の聚光灯になる。",
+    "uniqueSkill": {
+      "name": "集光の時間",
+      "cost": 2,
+      "category": "focus",
+      "attribute": "free",
+      "focusGain": 16,
+      "description": "輝き+16。次のターンにカードを1枚多く引き、AP+1する。",
+      "effects": [
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        },
+        {
+          "type": "next_turn_ap",
+          "value": 1
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_hikaru",
+    "name": "ヒカル",
+    "color": "#3C6854",
+    "group": "group_musical",
+    "attribute": "vocal",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。",
+    "unit": "tsubakisakuhana",
+    "grade": "2年",
+    "tagline": "このステージを、私が燃やして見せる！",
+    "uniqueSkill": {
+      "name": "灼熱ステージ",
+      "cost": 3,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 85,
+      "voltageGain": 10,
+      "description": "85点アピールし、ボルテージ+10。このターン使用したカード1枚につきスコア+5、倍率+0.1倍。",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 5
+        },
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.1
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_maya",
+    "name": "マーヤ",
+    "color": "#E48898",
+    "group": "group_musical",
+    "attribute": "dance",
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。",
+    "unit": "tsubakisakuhana",
+    "grade": "2年",
+    "tagline": "暗い空気なんて、笑って吹き飛ばしてあげる！",
+    "uniqueSkill": {
+      "name": "ムードメーカー・マジック",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 38,
+      "voltageGain": 6,
+      "description": "38点アピールし、ボルテージ+6。手札の別カード1枚をこのターン0コスト化。お邪魔1枚につき倍率+0.1倍。",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "mult_per_curse",
+          "value": 0.1
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "musical_anzu",
+    "name": "アンズ",
+    "color": "#D81F35",
+    "group": "group_musical",
+    "attribute": "visual",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。",
+    "unit": "takizakura",
+    "grade": "2年",
+    "tagline": "これが滝桜のステージ。本物の輝きを見せてあげる！",
+    "uniqueSkill": {
+      "name": "絶対センターの矜持",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 100,
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.6
+        }
+      ],
+      "description": "100点アピール。次のアピールの倍率×1.6。",
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "musical_misuzu",
+    "name": "ミスズ",
+    "color": "#004C71",
+    "group": "group_musical",
+    "attribute": "vocal",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。",
+    "unit": "takizakura",
+    "grade": "2年",
+    "tagline": "規律と厳しさで、部を前に進める。",
+    "uniqueSkill": {
+      "name": "部長の厳しい目",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "apGain": 1,
+      "description": "AP+1。手札の別カード1枚を除外するとスコア+15。ライブ中除外したカード1枚につき倍率+0.15倍。",
+      "effects": [
+        {
+          "type": "exhaust_other",
+          "reward": "score",
+          "value": 15
+        },
+        {
+          "type": "mult_per_exhausted",
+          "value": 0.15
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_toa",
+    "name": "トア",
+    "color": "#FF8C90",
+    "group": "group_musical",
+    "attribute": "dance",
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。",
+    "unit": "takizakura",
+    "grade": "1年",
+    "tagline": "その輝き、絶対についていく！",
+    "uniqueSkill": {
+      "name": "夢を追う走法",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 50,
+      "voltageGain": 8,
+      "drawCount": 1,
+      "description": "50点アピールし、ボルテージ+8。カードを1枚引く。このターン使用したカード1枚につきスコア+4。",
+      "effects": [
+        {
+          "type": "score_per_cards_played",
+          "value": 4
+        }
+      ],
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_rena",
+    "name": "レナ",
+    "color": "#ABC900",
+    "group": "group_musical",
+    "attribute": "visual",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。",
+    "unit": "takizakura",
+    "grade": "2年",
+    "tagline": "言葉はいらない。見ていて。",
+    "uniqueSkill": {
+      "name": "クールな終幕",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 110,
+      "voltageGain": 16,
+      "staminaCost": 12,
+      "description": "110点アピールし、ボルテージ+16。スタミナ-12。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "musical_sayaka",
+    "name": "サヤカ",
+    "color": "#FFEE50",
+    "group": "group_musical",
+    "attribute": "vocal",
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。",
+    "unit": "takizakura",
+    "grade": "2年",
+    "tagline": "みんなの笑顔が、一番大事！",
+    "uniqueSkill": {
+      "name": "陽風の気遣い",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "apGain": 1,
+      "mentalGain": 8,
+      "description": "AP+1、メンタル+8。次のターンにAP+2し、カードを1枚多く引く。",
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 2
+        },
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        }
+      ],
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "iki_polka",
+    "name": "高橋ポルカ",
+    "color": "#FFFF66",
+    "group": "group_ikizulive",
+    "attribute": "vocal",
+    "description": "イキヅライブ！のメンバー。属性はVo。",
+    "unit": "chaki",
+    "grade": "1年",
+    "tagline": "足が勝手に踊っちゃう！",
+    "uniqueSkill": {
+      "name": "勝手に踊りだすステップ",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "dance",
+      "baseScore": 60,
+      "voltageGain": 14,
+      "drawCount": 1,
+      "upgradeStyle": "scale",
+      "description": "60点アピール、ボルテージ+14、1枚ドロー。手札のお邪魔カード1枚につき追加で6点を獲得。",
+      "effects": [
+        {
+          "type": "score_per_curse",
+          "value": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "iki_mai",
+    "name": "麻布麻衣",
+    "color": "#4D93D9",
+    "group": "group_ikizulive",
+    "attribute": "dance",
+    "description": "イキヅライブ！のメンバー。属性はDa。",
+    "unit": "chaki",
+    "grade": "1年",
+    "tagline": "最適解は自分で組み立てるの。",
+    "uniqueSkill": {
+      "name": "自作ゼロコスト・プロトタイプ",
+      "cost": 1,
+      "category": "focus",
+      "attribute": "free",
+      "focusGain": 10,
+      "description": "フォーカス+10。手札の別カード1枚を0コスト化し、さらに他カード1枚を除外するとAP+1。",
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "exhaust_other",
+          "reward": "ap",
+          "value": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "iki_rei",
+    "name": "五桐玲",
+    "color": "#B5E6A2",
+    "group": "group_ikizulive",
+    "attribute": "visual",
+    "description": "イキヅライブ！のメンバー。属性はVi。",
+    "unit": "chaki",
+    "grade": "1年",
+    "tagline": "何回だって跳べる。これが最短距離。",
+    "uniqueSkill": {
+      "name": "逆回転・フルスロットル",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "free",
+      "baseScore": 95,
+      "staminaCost": 12,
+      "upgradeStyle": "scale",
+      "description": "スタミナ12消費で95点アピール。このターン使用したカード1枚につきアピール倍率+0.15。",
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.15
+        }
+      ]
+    }
+  },
+  {
+    "id": "iki_hanabi",
+    "name": "駒形花火",
+    "color": "#FF4747",
+    "group": "group_ikizulive",
+    "attribute": "vocal",
+    "description": "イキヅライブ！のメンバー。属性はVo。",
+    "unit": "chaki",
+    "grade": "1年",
+    "tagline": "花火は準備から咲くもの。",
+    "uniqueSkill": {
+      "name": "花火の準備・一筆啓上",
+      "cost": 1,
+      "category": "support",
+      "attribute": "visual",
+      "apGain": 1,
+      "mentalGain": 8,
+      "description": "AP+1、メンタル+8。次ターンのドロー数+1、次のアピール倍率が1.7倍になる。",
+      "effects": [
+        {
+          "type": "next_turn_draw",
+          "value": 1
+        },
+        {
+          "type": "next_appeal_mult",
+          "value": 1.7
+        }
+      ]
+    }
+  },
+  {
+    "id": "iki_kiseki",
+    "name": "金澤奇跡",
+    "color": "#FFB6C1",
+    "group": "group_ikizulive",
+    "attribute": "dance",
+    "description": "イキヅライブ！のメンバー。属性はDa。",
+    "unit": "minoritea",
+    "grade": "2年",
+    "tagline": "お菓子もライブも甘くなる。お邪魔カードは隠し味。",
+    "uniqueSkill": {
+      "name": "徹夜仕込みのケーキ",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 115,
+      "staminaCost": 14,
+      "upgradeStyle": "scale",
+      "effects": [
+        {
+          "type": "mult_per_curse",
+          "value": 0.18
+        }
+      ],
+      "description": "スタミナ14消費で115点アピール。手札のお邪魔カード1枚につきアピール倍率+0.18。"
+    }
+  },
+  {
+    "id": "iki_noriko",
+    "name": "調布のりこ",
+    "color": "#CC66FF",
+    "group": "group_ikizulive",
+    "attribute": "visual",
+    "description": "イキヅライブ！のメンバー。属性はVi。",
+    "unit": "minoritea",
+    "grade": "1年",
+    "tagline": "トスを上げるから、あとは思いっきり決めて！",
+    "uniqueSkill": {
+      "name": "絶対音感のセットアップ",
+      "cost": 1,
+      "category": "support",
+      "attribute": "vocal",
+      "apGain": 1,
+      "drawCount": 1,
+      "effects": [
+        {
+          "type": "next_appeal_mult",
+          "value": 1.6
+        }
+      ],
+      "description": "AP+1、1枚ドローし、次のアピールの倍率×1.6。",
+      "upgradeStyle": "cost_down"
+    }
+  },
+  {
+    "id": "iki_yukuri",
+    "name": "春宮ゆくり",
+    "color": "#C0E6F5",
+    "group": "group_ikizulive",
+    "attribute": "vocal",
+    "description": "イキヅライブ！のメンバー。属性はVo。",
+    "unit": "plumina",
+    "grade": "1年",
+    "tagline": "輝きは、呼吸の積み重ねから生まれるの。",
+    "uniqueSkill": {
+      "name": "優雅な輝きの蓄積",
+      "cost": 1,
+      "category": "voltage",
+      "attribute": "visual",
+      "baseScore": 40,
+      "voltageGain": 10,
+      "mentalGain": 8,
+      "effects": [
+        {
+          "type": "next_turn_ap",
+          "value": 1
+        }
+      ],
+      "description": "40点アピール、ボルテージ+10、メンタル+8。次ターンのAP+1。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "iki_kaguya",
+    "name": "此花輝夜",
+    "color": "#FF5B9D",
+    "group": "group_ikizulive",
+    "attribute": "dance",
+    "description": "イキヅライブ！のメンバー。属性はDa。",
+    "unit": "plumina",
+    "grade": "2年",
+    "tagline": "カードを打つほど、華やかに～。",
+    "uniqueSkill": {
+      "name": "華やかなコンボ・メソッド",
+      "cost": 2,
+      "category": "appeal",
+      "attribute": "visual",
+      "baseScore": 80,
+      "voltageGain": 10,
+      "effects": [
+        {
+          "type": "mult_per_cards_played",
+          "value": 0.15
+        }
+      ],
+      "description": "80点アピール、ボルテージ+10。このターン使用したカード1枚につきアピール倍率+0.15。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "iki_midori",
+    "name": "山田真緑",
+    "color": "#3FBF7F",
+    "group": "group_ikizulive",
+    "attribute": "visual",
+    "description": "イキヅライブ！のメンバー。属性はVi。",
+    "unit": "plumina",
+    "grade": "1年",
+    "tagline": "森ではまず安全を確保して、それから。",
+    "uniqueSkill": {
+      "name": "サバイバル・キャンプ支援",
+      "cost": 1,
+      "category": "support",
+      "attribute": "free",
+      "apGain": 2,
+      "voltageGain": 8,
+      "mentalGain": 20,
+      "description": "AP+2、ボルテージ+8、メンタル+20。コツコツと盤面を支える。",
+      "upgradeStyle": "scale"
+    }
+  },
+  {
+    "id": "iki_shione",
+    "name": "佐々木翔音",
+    "color": "#F2F2F2",
+    "group": "group_ikizulive",
+    "attribute": "vocal",
+    "description": "イキヅライブ！のメンバー。属性はVo。",
+    "unit": "sh1on",
+    "grade": "1年",
+    "tagline": "ボクの歌、聞いてくれる？。",
+    "uniqueSkill": {
+      "name": "孤高の弾き語り",
+      "cost": 1,
+      "category": "appeal",
+      "attribute": "vocal",
+      "baseScore": 75,
+      "effects": [
+        {
+          "type": "zero_cost_other_hand"
+        },
+        {
+          "type": "mult_per_exhausted",
+          "value": 0.15
+        }
+      ],
+      "description": "75点アピール。手札の別カード1枚を0コスト化し、ライブ中の除外カード1枚につきアピール倍率+0.15。",
+      "upgradeStyle": "scale"
+    }
+  }
+]

@@ -1,0 +1,259 @@
+[
+  {
+    "id": "syn_muse_3",
+    "name": "μ's スリーピース",
+    "requiredTags": { "group_muse": 3 },
+    "bonusMult": 1.5,
+    "description": "μ'sのメンバーが3人そろうと、スクールアイドル活動の力が跳ねる。"
+  },
+  {
+    "id": "syn_muse_5",
+    "name": "μ's フルコンボ",
+    "requiredTags": { "group_muse": 5 },
+    "bonusMult": 3.5,
+    "description": "μ'sが5人そろうと、ワンダーゾーン級のライブになる。"
+  },
+  {
+    "id": "syn_aqours_3",
+    "name": "Aqours スリーピース",
+    "requiredTags": { "group_aqours": 3 },
+    "bonusMult": 1.5,
+    "description": "Aqoursのメンバーが3人そろうと、浦の星の絆が輝く。"
+  },
+  {
+    "id": "syn_aqours_5",
+    "name": "Aqours フルコンボ",
+    "requiredTags": { "group_aqours": 5 },
+    "bonusMult": 3.5,
+    "description": "Aqoursが5人そろうと、サンシャインの大合唱になる。"
+  },
+  {
+    "id": "syn_nijigasaki_3",
+    "name": "虹ヶ咲 スリーピース",
+    "requiredTags": { "group_nijigasaki": 3 },
+    "bonusMult": 1.5,
+    "description": "虹ヶ咲のメンバーが3人そろうと、個性の色が混ざる。"
+  },
+  {
+    "id": "syn_nijigasaki_5",
+    "name": "虹ヶ咲 フルコンボ",
+    "requiredTags": { "group_nijigasaki": 5 },
+    "bonusMult": 3.5,
+    "description": "虹ヶ咲が5人そろうと、同好会の熱が爆発する。"
+  },
+  {
+    "id": "syn_liella_3",
+    "name": "Liella! スリーピース",
+    "requiredTags": { "group_liella": 3 },
+    "bonusMult": 1.5,
+    "description": "Liella!のメンバーが3人そろうと、始まりのメロディーが響く。"
+  },
+  {
+    "id": "syn_liella_5",
+    "name": "Liella! フルコンボ",
+    "requiredTags": { "group_liella": 5 },
+    "bonusMult": 3.5,
+    "description": "Liella!が5人そろうと、星屑のステージが広がる。"
+  },
+  {
+    "id": "syn_hasunosora_3",
+    "name": "蓮ノ空 スリーピース",
+    "requiredTags": { "group_hasunosora": 3 },
+    "bonusMult": 1.5,
+    "description": "蓮ノ空のメンバーが3人そろうと、校舎に歌声が満ちる。"
+  },
+  {
+    "id": "syn_hasunosora_5",
+    "name": "蓮ノ空 フルコンボ",
+    "requiredTags": { "group_hasunosora": 5 },
+    "bonusMult": 3.5,
+    "description": "蓮ノ空が5人そろうと、蓮の花が満開になる。"
+  },
+  {
+    "id": "syn_musical_3",
+    "name": "ミュージカル スリーピース",
+    "requiredTags": { "group_musical": 3 },
+    "bonusMult": 1.5,
+    "description": "ミュージカルのキャストが3人そろうと、舞台の幕が上がる。"
+  },
+  {
+    "id": "syn_musical_5",
+    "name": "ミュージカル フルコンボ",
+    "requiredTags": { "group_musical": 5 },
+    "bonusMult": 3.5,
+    "description": "ミュージカルのキャストが5人そろうと、物語がクライマックスへ。"
+  },
+  {
+    "id": "syn_ikizulive_3",
+    "name": "イキヅライブ スリーピース",
+    "requiredTags": { "group_ikizulive": 3 },
+    "bonusMult": 1.5,
+    "description": "イキヅライブ！のメンバーが3人そろうと、日常が輝き出す。"
+  },
+  {
+    "id": "syn_ikizulive_5",
+    "name": "イキヅライブ フルコンボ",
+    "requiredTags": { "group_ikizulive": 5 },
+    "bonusMult": 3.5,
+    "description": "イキヅライブ！が5人そろうと、街中がライブ会場になる。"
+  },
+  {
+    "id": "syn_attr_vocal",
+    "name": "ボーカルフォーカス",
+    "requiredTags": { "vocal": 3 },
+    "bonusMult": 1,
+    "description": "Vo属性が3枚以上そろうと、歌声で倍率が上がる。"
+  },
+  {
+    "id": "syn_attr_dance",
+    "name": "ダンスフォーカス",
+    "requiredTags": { "dance": 3 },
+    "bonusMult": 1,
+    "description": "Da属性が3枚以上そろうと、ステップで倍率が上がる。"
+  },
+  {
+    "id": "syn_attr_visual",
+    "name": "ビジュアルフォーカス",
+    "requiredTags": { "visual": 3 },
+    "bonusMult": 1,
+    "description": "Vi属性が3枚以上そろうと、映えで倍率が上がる。"
+  },
+  {
+    "id": "syn_attr_triple",
+    "name": "トライカラー",
+    "requiredTags": { "vocal": 1, "dance": 1, "visual": 1 },
+    "bonusMult": 1.2,
+    "description": "Vo・Da・Viがすべて含まれると、完璧なフォーメーションになる。"
+  },
+  {
+    "id": "syn_crossover",
+    "name": "クロスオーバー",
+    "condition": "distinct_prefix",
+    "distinctPrefix": "group_",
+    "minDistinct": 3,
+    "bonusMult": 1.5,
+    "description": "異なるグループが3種類以上そろうと、世代を越えた共演になる。"
+  },
+  {
+    "id": "syn_llfes",
+    "name": "大型フェス編成",
+    "condition": "distinct_prefix",
+    "distinctPrefix": "group_",
+    "minDistinct": 5,
+    "bonusMult": 3,
+    "description": "異なるグループが5種類以上そろうと、大型フェスの熱気が倍率を押し上げる。"
+  },
+  {
+    "id": "syn_large_group_6",
+    "name": "大型グループ編成",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "group_",
+    "minDistinct": 6,
+    "bonusMult": 2.5,
+    "description": "同グループが6人以上そろうと、大型グループ編成の一体感が生まれる。"
+  },
+  {
+    "id": "syn_full_member_9",
+    "name": "フルメンバー・ライブ",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "group_",
+    "minDistinct": 9,
+    "bonusMult": 4.5,
+    "maxStaminaBonus": 20,
+    "description": "同グループが9人以上そろうと、フルメンバー・ライブ。最大スタミナ+20。"
+  },
+  {
+    "id": "syn_unit_pair",
+    "name": "同ユニット連携",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "unit_",
+    "minDistinct": 2,
+    "bonusMult": 0.6,
+    "description": "同じ公式ユニットのメンバーが2人以上そろうと、息の合ったフォーメーションになる。"
+  },
+  {
+    "id": "syn_unit_trio",
+    "name": "同ユニット・フル",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "unit_",
+    "minDistinct": 3,
+    "bonusMult": 1.5,
+    "turnStartVoltage": 5,
+    "description": "同じ公式ユニットが3人以上そろうと大幅強化。毎ターン開始時ボルテージ+5。"
+  },
+  {
+    "id": "syn_grade_trio",
+    "name": "同学年連携",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "grade_",
+    "minDistinct": 3,
+    "excludedTags": ["grade_その他"],
+    "bonusMult": 0.8,
+    "description": "同じ学年（1〜3年）のメンバーが3人以上そろうと、クラスメートの連帯が倍率を押し上げる。"
+  },
+  {
+    "id": "syn_grade_harmony",
+    "name": "全学年ハーモニー",
+    "requiredTags": { "grade_1年": 1, "grade_2年": 1, "grade_3年": 1 },
+    "bonusMult": 0.5,
+    "startingApBonus": 1,
+    "startingFocus": 8,
+    "description": "1〜3年が全員そろうと、全学年ハーモニー。毎ターンAP+1＆ライブ開始輝き+8。"
+  },
+  {
+    "id": "syn_gen_102_triangle",
+    "name": "蓮ノ大三角",
+    "requiredTags": { "generation_102期": 3 },
+    "bonusMult": 1.5,
+    "startingFocus": 10,
+    "description": "102期が3人そろうと蓮ノ大三角。アピール倍率+1.5＆ライブ開始輝き+10。"
+  },
+  {
+    "id": "syn_gen_103_triple",
+    "name": "蓮ノ三連華",
+    "requiredTags": { "generation_103期": 3 },
+    "bonusMult": 1.5,
+    "startingVoltage": 15,
+    "description": "103期が3人そろうと蓮ノ三連華。アピール倍率+1.5＆ライブ開始ボルテージ+15。"
+  },
+  {
+    "id": "syn_gen_104_quad",
+    "name": "蓮ノ小四辺形",
+    "requiredTags": { "generation_104期": 4 },
+    "bonusMult": 2.2,
+    "turnStartFocus": 4,
+    "startingApBonus": 1,
+    "description": "104期が4人そろうと蓮ノ小四辺形。アピール倍率+2.2＆毎ターン輝き+4＆AP+1。"
+  },
+  {
+    "id": "syn_gen_106_bond",
+    "name": "106期の絆",
+    "requiredTags": { "generation_106期": 3 },
+    "bonusMult": 1.2,
+    "startingFocus": 6,
+    "description": "106期が3人そろうと、アピール倍率+1.2＆ライブ開始輝き+6。"
+  },
+  {
+    "id": "syn_gen_bond",
+    "name": "同期の絆",
+    "condition": "any_prefix_count",
+    "distinctPrefix": "generation_",
+    "minDistinct": 2,
+    "prefixCountMax": {
+      "generation_102期": 2,
+      "generation_103期": 2,
+      "generation_104期": 3,
+      "generation_106期": 2
+    },
+    "bonusMult": 0.5,
+    "description": "同じ期生が2人以上そろうと同期の絆（上位の期生シナジー発動時はそちらを優先）。"
+  },
+  {
+    "id": "syn_og_legend",
+    "name": "伝説のOG",
+    "requiredTags": { "grade_その他": 3 },
+    "bonusMult": 1.0,
+    "turnStartVoltage": 4,
+    "description": "卒業生（その他）が3人以上そろうと、伝説のOG。アピール倍率+1.0＆毎ターンボルテージ+4。"
+  }
+]

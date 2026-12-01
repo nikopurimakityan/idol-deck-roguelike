@@ -1,0 +1,58 @@
+[
+  {
+    "id": "blessing_funds",
+    "name": "ライブ資金援助",
+    "description": "トキメキ +80",
+    "tag": "normal",
+    "effects": [{ "type": "tokimeki", "value": 80 }]
+  },
+  {
+    "id": "blessing_stage_expand",
+    "name": "ステージ先行拡張",
+    "description": "ステージ出場枠 +1（初期5枠スタート）。さらに序盤の仕込み用にトキメキ +50",
+    "tag": "stage_slot",
+    "effects": [
+      { "type": "stage_slot", "value": 1 },
+      { "type": "tokimeki", "value": 50 }
+    ]
+  },
+  {
+    "id": "blessing_oshi_training",
+    "name": "推しへの特訓",
+    "description": "編成メンバーからランダム1人を覚醒Lv+1＆差し入れアイテム1個獲得",
+    "tag": "normal",
+    "effects": [
+      { "type": "awaken_random", "value": 1 },
+      { "type": "grant_random_item", "count": 1 }
+    ]
+  },
+  {
+    "id": "blessing_lucky_costume",
+    "name": "幸運のステージ衣装",
+    "description": "ランダムな通常レリック1個を獲得",
+    "tag": "normal",
+    "effects": [{ "type": "grant_random_normal_relic", "count": 1 }]
+  },
+  {
+    "id": "blessing_peak_condition",
+    "name": "万全のコンディション",
+    "description": "スタミナ・メンタル最大値 +15＆現在値も同量回復。さらにトキメキ+40・1ターン目AP+1",
+    "tag": "normal",
+    "effects": [
+      { "type": "max_gauge_bonus", "value": 15 },
+      { "type": "tokimeki", "value": 40 },
+      { "type": "first_turn_ap", "value": 1 }
+    ]
+  },
+  {
+    "id": "blessing_high_risk",
+    "name": "背水の覚悟（ハイリスク）",
+    "description": "お邪魔「不安」を1枚デッキに追加する代わりに、トキメキ +130 ＆ 通常レリック1個",
+    "tag": "high_risk",
+    "effects": [
+      { "type": "add_curse_to_deck", "curseId": "curse_anxiety", "count": 1 },
+      { "type": "tokimeki", "value": 130 },
+      { "type": "grant_random_normal_relic", "count": 1 }
+    ]
+  }
+]

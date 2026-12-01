@@ -1,0 +1,40 @@
+[
+  {
+    "id": "skill_standby_keep",
+    "name": "スタンバイキープ",
+    "cost": 1,
+    "category": "support",
+    "attribute": "free",
+    "apGain": 1,
+    "mentalGain": 6,
+    "standby": true,
+    "description": "AP+1、メンタル+6。スタンバイ：ターン終了時も手札に残る。",
+    "rarity": "R",
+    "color": "#38BDF8"
+  },
+  {
+    "id": "skill_opening_spark",
+    "name": "オープニングスパーク",
+    "cost": 1,
+    "category": "appeal",
+    "attribute": "free",
+    "baseScore": 42,
+    "voltageGain": 8,
+    "opening": true,
+    "description": "42点アピール、Volt+8。オープニング：1ターン目の初手に優先して入る。",
+    "rarity": "R",
+    "color": "#FBBF24"
+  },
+  {
+    "id": "skill_anthem_focus_wave",
+    "name": "輝きのアンセム",
+    "cost": 2,
+    "category": "anthem",
+    "attribute": "free",
+    "focusGain": 6,
+    "anthemEffect": { "type": "turn_focus", "value": 4 },
+    "description": "輝き+6し除外。以降毎ターン開始時に輝き+4（ライブ終了まで）。",
+    "rarity": "SR",
+    "color": "#A78BFA"
+  }
+]

@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "event_echo_corridor",
+    "title": "残響の廊下",
+    "description": "ダンジョンの壁が歌声を反響させている。声を乗せると道が開けるかもしれない。",
+    "choices": [
+      {
+        "id": "echo_rest",
+        "label": "静かに通り抜ける",
+        "description": "無理せず進む。スタミナを少し回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 10
+          }
+        ],
+        "successText": "息を整えながら廊下を抜けた。スタミナが戻ってきた。"
+      },
+      {
+        "id": "echo_sing",
+        "label": "声を重ねてみる（Vo判定）",
+        "description": "成功ならトキメキとメンタル。失敗すると不安が混じる。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 40,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 20
+          },
+          {
+            "type": "mental",
+            "value": 10
+          },
+          {
+            "type": "gain_item"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -15
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "残響がハーモニーになり、光の道が現れた。差し入れも手に入った。",
+        "failureText": "音が歪み、胸の奥に不安が残った。"
+      }
+    ]
+  },
+  {
+    "id": "event_glow_mushroom",
+    "title": "光るキノコの群れ",
+    "description": "床一面が淡い光を放つキノコで覆われている。触るか、避けるか。",
+    "choices": [
+      {
+        "id": "mushroom_avoid",
+        "label": "慎重に迂回する",
+        "description": "安全だが時間がかかり、スタミナを少し使う。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -5
+          }
+        ],
+        "successText": "遠回りしたが無事だった。少し疲れただけだ。"
+      },
+      {
+        "id": "mushroom_touch",
+        "label": "キノコの粉を浴びる（Vi判定）",
+        "description": "成功なら回復とトキメキ。失敗すると疲労が混入する。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 35,
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 20
+          },
+          {
+            "type": "tokimeki",
+            "value": 10
+          },
+          {
+            "type": "gain_item",
+            "itemId": "item_quick_snack"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -15
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "粉がキラキラと舞い、体が軽くなった。差し入れのスナックも見つかった。",
+        "failureText": "粉で咳き込み、足取りが重くなった。"
+      },
+      {
+        "id": "mushroom_collect",
+        "label": "少しだけ持ち帰る",
+        "description": "トキメキを得る代わりにメンタルが少し下がる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 15
+          },
+          {
+            "type": "mental",
+            "value": -8
+          }
+        ],
+        "successText": "不思議な粉を袋に入れた。得した気もするが、妙に落ち着かない。"
+      }
+    ]
+  },
+  {
+    "id": "event_practice_mirror",
+    "title": "練習用ミラー部屋",
+    "description": "壁一面が鏡の部屋。誰かのフォーメーションの残像が踊っている。",
+    "choices": [
+      {
+        "id": "mirror_copy",
+        "label": "残像を真似する（Da判定）",
+        "description": "成功ならメンバーカード獲得。失敗すると疲労。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 38,
+        "successEffects": [
+          {
+            "type": "gain_member"
+          },
+          {
+            "type": "mental",
+            "value": 8
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -12
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "ステップが噛み合い、新しい仲間の気配が残った。",
+        "failureText": "足を滑らせ、体が鉛のように重い。"
+      },
+      {
+        "id": "mirror_rest",
+        "label": "鏡の前でストレッチ",
+        "description": "メンタルとスタミナを少し回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 8
+          },
+          {
+            "type": "mental",
+            "value": 8
+          }
+        ],
+        "successText": "姿勢を正し、心も体も軽くなった。"
+      }
+    ]
+  },
+  {
+    "id": "event_lost_penlight",
+    "title": "落ちていたペンライト",
+    "description": "通路に虹色のペンライトが転がっている。拾うべきか迷う。",
+    "choices": [
+      {
+        "id": "penlight_pick",
+        "label": "拾って充電する",
+        "description": "トキメキを得る。ただしメンタルがわずかに揺れる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 25
+          },
+          {
+            "type": "mental",
+            "value": -5
+          }
+        ],
+        "successText": "ペンライトが温かく光った。誰かの応援が聞こえる気がする。"
+      },
+      {
+        "id": "penlight_leave",
+        "label": "持ち主に返すつもりで置く",
+        "description": "メンタルが回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 15
+          }
+        ],
+        "successText": "置き直すと、胸のざわつきが少し和らいだ。"
+      },
+      {
+        "id": "penlight_wave",
+        "label": "振って合図する（Vo判定）",
+        "description": "成功ならお邪魔除去とトキメキ。失敗すると不安。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 42,
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          },
+          {
+            "type": "tokimeki",
+            "value": 12
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "合図に応えて影が薄れ、心が軽くなった。",
+        "failureText": "返事はなく、闇が少し濃くなった。"
+      }
+    ]
+  },
+  {
+    "id": "event_stage_trap",
+    "title": "崩れたステージ床",
+    "description": "足場が抜け落ちそうな本番ステージ跡。ジャンプで渡るか、ゆっくり降りるか。",
+    "choices": [
+      {
+        "id": "trap_jump",
+        "label": "跳躍で飛び越える（Da判定）",
+        "description": "成功ならトキメキ。失敗するとスタミナ大減と疲労。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 33,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 30
+          },
+          {
+            "type": "mental",
+            "value": 5
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -25
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "着地が決まり、観客席の幻影が拍手した。",
+        "failureText": "床が崩れ、転倒して息が上がった。"
+      },
+      {
+        "id": "trap_climb",
+        "label": "慎重に降りて進む",
+        "description": "スタミナを中程度消費するが安全。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -12
+          }
+        ],
+        "successText": "時間はかかったが、怪我なく通り抜けた。"
+      }
+    ]
+  },
+  {
+    "id": "event_costume_closet",
+    "title": "衣装クローゼット",
+    "description": "ラックに色とりどりの衣装が並ぶ。試着すると誰かの気配が宿るかも。",
+    "choices": [
+      {
+        "id": "closet_try",
+        "label": "一番目立つ衣装を試す（Vi判定）",
+        "description": "成功ならメンバー獲得。失敗するとメンタル低下。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 40,
+        "successEffects": [
+          {
+            "type": "gain_member"
+          },
+          {
+            "type": "tokimeki",
+            "value": 8
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -18
+          },
+          {
+            "type": "tokimeki",
+            "value": -5
+          }
+        ],
+        "successText": "衣装がしっくりき、新しいメンバーの姿が重なった。",
+        "failureText": "サイズが合わず、鏡の中の自分が揺らいだ。"
+      },
+      {
+        "id": "closet_organize",
+        "label": "ラックを整える",
+        "description": "お邪魔カードを1枚取り除ける（あれば）。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          }
+        ],
+        "successText": "散らかった衣装を畳むうちに、嫌な気配が薄れた。"
+      }
+    ]
+  },
+  {
+    "id": "event_whisper_well",
+    "title": "願いの井戸",
+    "description": "水面に星が映る井戸。コイン代わりにトキメキを投げると答えが返る。",
+    "choices": [
+      {
+        "id": "well_offer",
+        "label": "トキメキを捧げる",
+        "description": "トキメキを消費してスタミナとメンタルを回復。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": -20
+          },
+          {
+            "type": "stamina",
+            "value": 25
+          },
+          {
+            "type": "mental",
+            "value": 20
+          }
+        ],
+        "successText": "水面がきらめき、疲れと不安が洗い流された。"
+      },
+      {
+        "id": "well_listen",
+        "label": "井戸の声を聴く（Vo判定）",
+        "description": "成功ならトキメキ増。失敗すると不安混入。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 45,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 22
+          },
+          {
+            "type": "mental",
+            "value": 5
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -10
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "井戸が歌詞を囁き、胸にトキメキが満ちた。",
+        "failureText": "低く響く声に、不安だけが残った。"
+      },
+      {
+        "id": "well_ignore",
+        "label": "触れずに去る",
+        "description": "変化なし。安全策。",
+        "kind": "guaranteed",
+        "successEffects": [],
+        "successText": "不思議な井戸を後にした。何事も起きなかった。"
+      }
+    ]
+  },
+  {
+    "id": "event_backstage_snack",
+    "title": "楽屋の差し入れ",
+    "description": "テーブルに甘いお菓子と塩むすびが置いてある。誰かの差し入れらしい。",
+    "choices": [
+      {
+        "id": "snack_sweet",
+        "label": "甘いものを食べる",
+        "description": "メンタル大回復、スタミナ少し回復。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 25
+          },
+          {
+            "type": "stamina",
+            "value": 5
+          }
+        ],
+        "successText": "糖分が染みて、表情がやわらいだ。"
+      },
+      {
+        "id": "snack_salt",
+        "label": "塩むすびで体力をつける",
+        "description": "スタミナ大回復。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 30
+          }
+        ],
+        "successText": "腹ごしらえ完了。次のステージに走れそうだ。"
+      },
+      {
+        "id": "snack_share",
+        "label": "分け合いの儀式（Vi判定）",
+        "description": "成功ならメンバー獲得。失敗するとトキメキ減少。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 36,
+        "successEffects": [
+          {
+            "type": "gain_member"
+          },
+          {
+            "type": "mental",
+            "value": 10
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "tokimeki",
+            "value": -10
+          }
+        ],
+        "successText": "分け合った瞬間、新しい仲間が手を振った。",
+        "failureText": "誰も現れず、袋だけが寂しく残った。"
+      }
+    ]
+  },
+  {
+    "id": "event_shadow_fan",
+    "title": "影のファンミーティング",
+    "description": "暗いホールに、ペンライトの点だけが揺れている。呼びかけに応える？",
+    "choices": [
+      {
+        "id": "fan_greet",
+        "label": "笑顔で手を振る（Vi判定）",
+        "description": "成功ならトキメキとお邪魔除去。失敗すると不安。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 40,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 18
+          },
+          {
+            "type": "remove_curse"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -12
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "影のファンが歓声を上げ、嫌な気配が晴れた。",
+        "failureText": "反応はなく、視線だけが重く残った。"
+      },
+      {
+        "id": "fan_run",
+        "label": "会わずに走り去る",
+        "description": "スタミナを使うがメンタルは守れる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -10
+          },
+          {
+            "type": "mental",
+            "value": 5
+          }
+        ],
+        "successText": "息を切らしつつも、心は無事だった。"
+      }
+    ]
+  },
+  {
+    "id": "event_rhythm_gate",
+    "title": "リズムの門",
+    "description": "石の門がメトロノームのように開閉している。タイミングを合わせれば通れる。",
+    "choices": [
+      {
+        "id": "gate_dance",
+        "label": "リズムに乗って突入（Da判定）",
+        "description": "成功ならトキメキとスタミナ回復。失敗すると疲労とスタミナ減。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 37,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 16
+          },
+          {
+            "type": "stamina",
+            "value": 12
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -18
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "門が拍子に合わせて開き、勢いよく通り抜けた。",
+        "failureText": "タイミングを外し、門に肩をぶつけた。"
+      },
+      {
+        "id": "gate_wait",
+        "label": "開くまで待つ",
+        "description": "安全だがメンタルが少し下がる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": -6
+          }
+        ],
+        "successText": "長く待たされ、少しじれてしまったが無事通過した。"
+      },
+      {
+        "id": "gate_force",
+        "label": "力づくでこじ開ける",
+        "description": "スタミナを大きく消費して通る。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -20
+          }
+        ],
+        "successText": "門は開いたが、腕がすっかり疲れた。"
+      }
+    ]
+  },
+  {
+    "id": "event_street_live_spot",
+    "title": "駅前のゲリラステージ",
+    "description": "人通りの多い駅前広場に小さなフリースペースが空いている。飛び入りで歌えば注目を浴びられそうだ。",
+    "choices": [
+      {
+        "id": "street_sing",
+        "label": "アカペラで歌い上げる（Vo判定）",
+        "description": "成功ならトキメキ大量獲得と差し入れ。失敗するとメンタル低下。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 50,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 35
+          },
+          {
+            "type": "gain_item"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -15
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "立ち止まった観客から大きな拍手が沸き起こり、応援の差し入れをもらった！",
+        "failureText": "人の波に声が飲まれてしまい、少し自信をなくしてしまった。"
+      },
+      {
+        "id": "street_watch",
+        "label": "フライヤーだけ配って移動する",
+        "description": "安全に少量のトキメキを得る。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 12
+          }
+        ],
+        "successText": "何人かが笑顔でチラシを受け取ってくれた。"
+      }
+    ]
+  },
+  {
+    "id": "event_rooftop_rehearsal",
+    "title": "夕焼けの屋上ステップ",
+    "description": "校舎の屋上がオレンジ色の夕日で染まっている。風と遠くの街の音が、ちょうどいい練習の伴奏になりそうだ。",
+    "choices": [
+      {
+        "id": "rooftop_practice",
+        "label": "ダンスを全力で踊り込む（Da判定）",
+        "description": "成功ならトキメキ獲得とメンタル回復。失敗するとスタミナが減り、疲労が加わる。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 45,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 30
+          },
+          {
+            "type": "mental",
+            "value": 15
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -20
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "夕焼けに溶け込むようにステップが回り、達成感が心を満たした。",
+        "failureText": "ステップで足をつまずいて転んでしまった。脚が重くなり、疲労感だけが残る。"
+      },
+      {
+        "id": "rooftop_rest",
+        "label": "夕焼けを眺めながら休憩する",
+        "description": "安全にスタミナを回復できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 20
+          }
+        ],
+        "successText": "遠くの街の音を聞きながら水を飲んで、体の緊張がほどけていく。"
+      }
+    ]
+  },
+  {
+    "id": "event_costume_atelier",
+    "title": "秘密の衣装アトリエ",
+    "description": "路地の奥に、アイドルの衣装を作る小さなアトリエがある。店主は新しい衣装のモデルを探しているようだ。",
+    "choices": [
+      {
+        "id": "atelier_tryon",
+        "label": "新作のプロトタイプを試着する（Vi判定）",
+        "description": "成功ならトキメキ大量獲得と差し入れ。失敗するとスタミナが減る。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 40,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 45
+          },
+          {
+            "type": "gain_item"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -18
+          }
+        ],
+        "successText": "プロトタイプはぴったりとフィット。店主に大絶賛され、お礼の差し入れをもらった！",
+        "failureText": "何時間もポーズを決め続けたせいで、体がだるくなってしまった。"
+      },
+      {
+        "id": "atelier_chat",
+        "label": "店主とお茶を飲みながら話す",
+        "description": "メンタルが回復し、お邪魔カード1枚が除去される。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 15
+          },
+          {
+            "type": "remove_curse"
+          }
+        ],
+        "successText": "店主のファッション談義に耳を傾け、頭がすっきりして不安が軽くなった。"
+      }
+    ]
+  },
+  {
+    "id": "event_radio_guest",
+    "title": "ローカルラジオの飛び入り出演",
+    "description": "地元のラジオ局で午後の番組がピンチ。アナウンサーがあなたにゲスト代役を呼びかけてきた。",
+    "choices": [
+      {
+        "id": "radio_live_sing",
+        "label": "生放送で歌う（Vo判定）",
+        "description": "成功なら新しい仲間が加入し、トキメキも得られる。失敗すると不安が加わる。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 35,
+        "successEffects": [
+          {
+            "type": "gain_member"
+          },
+          {
+            "type": "tokimeki",
+            "value": 20
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "歌声が街中に届き、放送を聞いてきたファンがユニットに仲間入りをしてくれた！",
+        "failureText": "マイクの残響で声が震えてしまった。その放送を気にしてばかりいそうだ。"
+      },
+      {
+        "id": "radio_listen",
+        "label": "静かに番組を聴くだけにする",
+        "description": "少量のトキメキを得られる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 15
+          }
+        ],
+        "successText": "目を閉じて番組を聴きながら、心が少しだけ弾んだ。"
+      }
+    ]
+  },
+  {
+    "id": "event_mirror_studio",
+    "title": "鏡張りのダンススタジオ",
+    "description": "空き状態のレッスン室は床から天井まで鏡で覆われている。自分の姿が、思っていたよりずっと格好よく映っている。",
+    "choices": [
+      {
+        "id": "studio_dance_off",
+        "label": "フリーダンスに挑戦する（Da判定）",
+        "description": "成功ならお邪魔カード1枚を除去しスタミナ回復。失敗すると疲労が加わる。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 55,
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          },
+          {
+            "type": "stamina",
+            "value": 20
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          }
+        ],
+        "successText": "鏡の前で自由に踊り、汗と一緒に心のモヤも吹き飛んだ。",
+        "failureText": "同じ動きを何度も繰り返してしまい、体だけが疲れてしまった。"
+      },
+      {
+        "id": "studio_shoot",
+        "label": "鏡の前でクールな写真を撮る",
+        "description": "スタミナ-10の代わりにトキメキ+30を得られる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -10
+          },
+          {
+            "type": "tokimeki",
+            "value": 30
+          }
+        ],
+        "successText": "鏡の前で撮った写真が反響を呼び、人気に火がついた。"
+      }
+    ]
+  },
+  {
+    "id": "event_magazine_snap",
+    "title": "街角スナップの撮影依頼",
+    "description": "ストリート雑誌のカメラマンが声をかけてきた。ありのままの日常姿を撮りたいというのだ。",
+    "choices": [
+      {
+        "id": "snap_pose",
+        "label": "撮影に協力する（Vi判定）",
+        "description": "成功ならトキメキ+40とメンタル+10。失敗するとメンタル-15。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 60,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 40
+          },
+          {
+            "type": "mental",
+            "value": 10
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -15
+          }
+        ],
+        "successText": "雑誌に載った写真が反響を呼び、ますます自信がついてきた。",
+        "failureText": "写真が硬くなってしまい、仕上がりを気にしてばかりいそうだ。"
+      },
+      {
+        "id": "snap_gift",
+        "label": "カメラマンからのお礼を受け取る",
+        "description": "ランダムな差し入れアイテム1個を獲得できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "gain_item"
+          }
+        ],
+        "successText": "カメラマンが協力のお礼として、心遣いの差し入れをくれた。"
+      }
+    ]
+  },
+  {
+    "id": "event_midnight_special_training",
+    "title": "深夜の限界特訓",
+    "description": "全員が帰った後のレッスン室は、不気味なほど静か。夜の空気だけが、あなたの体の限界を囁いている。",
+    "choices": [
+      {
+        "id": "midnight_allout",
+        "label": "限界まで追い込む（全力特訓）",
+        "description": "スタミナ-20と疲労が加わる代わりに、トキメキ+55と差し入れアイテムを獲得。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -20
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          },
+          {
+            "type": "tokimeki",
+            "value": 55
+          },
+          {
+            "type": "gain_item"
+          }
+        ],
+        "successText": "限界を超えた特訓は、体に熱い余韻を残した。誰かが差し入れてくれたお礼の品も手に入った。"
+      },
+      {
+        "id": "midnight_light",
+        "label": "軽くトレーニングする",
+        "description": "スタミナ-10の代わりにトキメキ+25を獲得できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -10
+          },
+          {
+            "type": "tokimeki",
+            "value": 25
+          }
+        ],
+        "successText": "無理のない範囲で動きを磨き、心だけが静かに弾んだ。"
+      },
+      {
+        "id": "midnight_sleep",
+        "label": "帰って寝る",
+        "description": "スタミナ+15を回復できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 15
+          }
+        ],
+        "successText": "深く眠り、朝には頭がすっきりしていた。"
+      }
+    ]
+  },
+  {
+    "id": "event_shrine_blessing",
+    "title": "階段の上の神社参拝",
+    "description": "長い階段を登った先に小さな神社がある。空気が澄んでいて、ここでなら心が整いそうだと感じる。",
+    "choices": [
+      {
+        "id": "shrine_vow",
+        "label": "心を込めて祈願する",
+        "description": "お邪魔カード1枚を除去し、メンタル+15が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          },
+          {
+            "type": "mental",
+            "value": 15
+          }
+        ],
+        "successText": "必死に祈りを捧げると、心に重かった不安がすっと消えていった。"
+      },
+      {
+        "id": "shrine_offering",
+        "label": "大切なお守りをお供えする",
+        "description": "トキメキ-15の代わりにアイテムを獲得し、スタミナ+20が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": -15
+          },
+          {
+            "type": "gain_item"
+          },
+          {
+            "type": "stamina",
+            "value": 20
+          }
+        ],
+        "successText": "大切だったお守りを神様に捧げ、代わりに力強いアイテムを授かった。体も軽くなった。"
+      },
+      {
+        "id": "shrine_brief",
+        "label": "軽くお参りして帰る",
+        "description": "メンタル+10が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 10
+          }
+        ],
+        "successText": "軽く一礼して帰り、心が少しだけ落ち着いていた。"
+      }
+    ]
+  },
+  {
+    "id": "event_wandering_idol",
+    "title": "迷子のスクールアイドル",
+    "description": "制服姿の少女が路地をさまよっている。どうやらユニットと離れ、道に迷ったらしい。",
+    "choices": [
+      {
+        "id": "idol_practice",
+        "label": "声をかけて一緒に練習する（Vi判定）",
+        "description": "成功ならメンバー加入とトキメキ+15。失敗するとスタミナ-10。",
+        "kind": "dice",
+        "diceTag": "visual",
+        "baseSuccessRate": 45,
+        "successEffects": [
+          {
+            "type": "gain_member"
+          },
+          {
+            "type": "tokimeki",
+            "value": 15
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -10
+          }
+        ],
+        "successText": "一緒に練習した魅力が響き、少女はユニットへの加入を決意してくれた！",
+        "failureText": "練習は少しぎこちなく終わり、走り回ったせいで疲れてしまった。"
+      },
+      {
+        "id": "idol_recruit",
+        "label": "その場でスカウトする",
+        "description": "スタミナ-15を消費して、必ずメンバー1人を獲得できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": -15
+          },
+          {
+            "type": "gain_member"
+          }
+        ],
+        "successText": "長い時間話してスカウトに成功した。疲れたけれど、新しい仲間ができた。"
+      },
+      {
+        "id": "idol_pass",
+        "label": "見送る",
+        "description": "メンタル+10が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 10
+          }
+        ],
+        "successText": "ユニットを探しに行く彼女の背中を見送り、心が温かくなった。"
+      }
+    ]
+  },
+  {
+    "id": "event_backstage_catering",
+    "title": "豪華なケータリング差し入れ",
+    "description": "有名レストランの名前が書かれたケータリング箱がバックステージに届いた。食欲をそそる匂いが漂っている。",
+    "choices": [
+      {
+        "id": "catering_meal",
+        "label": "しっかり食べる",
+        "description": "スタミナ+25が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "stamina",
+            "value": 25
+          }
+        ],
+        "successText": "ガッツリと食べきり、体がずっしりと軽くなった。"
+      },
+      {
+        "id": "catering_sweet",
+        "label": "甘いスイーツを選ぶ",
+        "description": "メンタル+25が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "mental",
+            "value": 25
+          }
+        ],
+        "successText": "甘さが口いっぱいに広がり、心がふわっと癒された。"
+      },
+      {
+        "id": "catering_pack",
+        "label": "差し入れを包んでもらう",
+        "description": "ランダムな差し入れアイテム1個を獲得できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "gain_item"
+          }
+        ],
+        "successText": "残りをきれいに包んでもらい、必要なときに使えるようにした。"
+      }
+    ]
+  },
+  {
+    "id": "event_overbooked_schedule",
+    "title": "過密スケジュールのオファー",
+    "description": "制作会社から一日に三本出演する過密スケジュールのオファーが来た。滅多にないチャンスだが、体への負担は明白だ。",
+    "choices": [
+      {
+        "id": "schedule_allin",
+        "label": "無理して全部引き受ける",
+        "description": "疲労と不安の2枚のお邪魔カードが加わる代わりに、トキメキ+60とアイテムを獲得。お邪魔逆用ビルドに最適。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 60
+          },
+          {
+            "type": "gain_item"
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_fatigue"
+          },
+          {
+            "type": "add_curse",
+            "curseId": "curse_anxiety"
+          }
+        ],
+        "successText": "一日三本を平然と引き受けた。話題は爆発し、お礼の品まで手に入った――だが体は悲鳴を上げ始めている。"
+      },
+      {
+        "id": "schedule_negotiate",
+        "label": "条件を絞って受ける（Da判定）",
+        "description": "成功ならトキメキ+35。失敗するとメンタル-10。",
+        "kind": "dice",
+        "diceTag": "dance",
+        "baseSuccessRate": 55,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 35
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "mental",
+            "value": -10
+          }
+        ],
+        "successText": "条件を現実的な範囲に絞り、うまくオファーを取り付けた。話題はちょうどいい感じだ。",
+        "failureText": "交渉はこじれてしまい、オファーを逃してしまった。少し残念な気分だ。"
+      },
+      {
+        "id": "schedule_decline",
+        "label": "断って休む",
+        "description": "お邪魔カード1枚を除去できる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          }
+        ],
+        "successText": "オファーを断んでゆっくり休み、心がすっきり軽くなった。"
+      }
+    ]
+  },
+  {
+    "id": "event_fan_letter_box",
+    "title": "溢れるファンレターボックス",
+    "description": "ファンレターのBOXが、届き続けた手紙でパンパンに膨らんでいる。中には差し入れも混ざっているようだ。",
+    "choices": [
+      {
+        "id": "letter_read",
+        "label": "じっくり全部読む",
+        "description": "お邪魔カード1枚を除去し、メンタル+20が回復する。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "remove_curse"
+          },
+          {
+            "type": "mental",
+            "value": 20
+          }
+        ],
+        "successText": "温かい言葉を一通ずつ読み、不安が溶けて心が満たされていった。"
+      },
+      {
+        "id": "letter_live",
+        "label": "熱い返信ライブを企画する（Vo判定）",
+        "description": "成功ならトキメキ+45とメンバー加入。失敗するとスタミナ-15。",
+        "kind": "dice",
+        "diceTag": "vocal",
+        "baseSuccessRate": 40,
+        "successEffects": [
+          {
+            "type": "tokimeki",
+            "value": 45
+          },
+          {
+            "type": "gain_member"
+          }
+        ],
+        "failureEffects": [
+          {
+            "type": "stamina",
+            "value": -15
+          }
+        ],
+        "successText": "返信ライブは大成功。会場に駆けつけたファンがユニットに仲間入りをしてくれた！",
+        "failureText": "ライブの企画は予想以上に体力を消耗してしまった。"
+      },
+      {
+        "id": "letter_gift",
+        "label": "差し入れだけ受け取る",
+        "description": "ランダムなアイテム1個を獲得し、トキメキ+10を得られる。",
+        "kind": "guaranteed",
+        "successEffects": [
+          {
+            "type": "gain_item"
+          },
+          {
+            "type": "tokimeki",
+            "value": 10
+          }
+        ],
+        "successText": "差し入れを受け取り、感謝の気持ちで心が弾んだ。"
+      }
+    ]
+  }
+]

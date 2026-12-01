@@ -1,0 +1,934 @@
+[
+  {
+    "id": "muse_honoka",
+    "name": "高坂穂乃果",
+    "color": "#F38500",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_muse",
+      "vocal"
+    ],
+    "description": "μ'sのメンバー。属性はVo。"
+  },
+  {
+    "id": "muse_eli",
+    "name": "絢瀬絵里",
+    "color": "#7AEEFF",
+    "baseScore": 39,
+    "baseMult": 0.15,
+    "tags": [
+      "group_muse",
+      "dance"
+    ],
+    "description": "μ'sのメンバー。属性はDa。"
+  },
+  {
+    "id": "muse_kotori",
+    "name": "南ことり",
+    "color": "#CEBFBF",
+    "baseScore": 43,
+    "baseMult": 0.2,
+    "tags": [
+      "group_muse",
+      "visual"
+    ],
+    "description": "μ'sのメンバー。属性はVi。"
+  },
+  {
+    "id": "muse_umi",
+    "name": "園田海未",
+    "color": "#1769FF",
+    "baseScore": 46,
+    "baseMult": 0.25,
+    "tags": [
+      "group_muse",
+      "vocal"
+    ],
+    "description": "μ'sのメンバー。属性はVo。"
+  },
+  {
+    "id": "muse_rin",
+    "name": "星空凛",
+    "color": "#FFF832",
+    "baseScore": 50,
+    "baseMult": 0.3,
+    "tags": [
+      "group_muse",
+      "dance"
+    ],
+    "description": "μ'sのメンバー。属性はDa。"
+  },
+  {
+    "id": "muse_maki",
+    "name": "西木野真姫",
+    "color": "#FF503E",
+    "baseScore": 54,
+    "baseMult": 0.1,
+    "tags": [
+      "group_muse",
+      "visual"
+    ],
+    "description": "μ'sのメンバー。属性はVi。"
+  },
+  {
+    "id": "muse_nozomi",
+    "name": "東條希",
+    "color": "#C455F6",
+    "baseScore": 58,
+    "baseMult": 0.15,
+    "tags": [
+      "group_muse",
+      "vocal"
+    ],
+    "description": "μ'sのメンバー。属性はVo。"
+  },
+  {
+    "id": "muse_hanayo",
+    "name": "小泉花陽",
+    "color": "#6AE673",
+    "baseScore": 61,
+    "baseMult": 0.2,
+    "tags": [
+      "group_muse",
+      "dance"
+    ],
+    "description": "μ'sのメンバー。属性はDa。"
+  },
+  {
+    "id": "muse_nico",
+    "name": "矢澤にこ",
+    "color": "#FF4F91",
+    "baseScore": 65,
+    "baseMult": 0.25,
+    "tags": [
+      "group_muse",
+      "visual"
+    ],
+    "description": "μ'sのメンバー。属性はVi。"
+  },
+  {
+    "id": "aqours_chika",
+    "name": "高海千歌",
+    "color": "#FF9547",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_aqours",
+      "vocal"
+    ],
+    "description": "Aqoursのメンバー。属性はVo。"
+  },
+  {
+    "id": "aqours_riko",
+    "name": "桜内梨子",
+    "color": "#FF9EAC",
+    "baseScore": 39,
+    "baseMult": 0.15,
+    "tags": [
+      "group_aqours",
+      "dance"
+    ],
+    "description": "Aqoursのメンバー。属性はDa。"
+  },
+  {
+    "id": "aqours_kanan",
+    "name": "松浦果南",
+    "color": "#27C1B7",
+    "baseScore": 43,
+    "baseMult": 0.2,
+    "tags": [
+      "group_aqours",
+      "visual"
+    ],
+    "description": "Aqoursのメンバー。属性はVi。"
+  },
+  {
+    "id": "aqours_dia",
+    "name": "黒澤ダイヤ",
+    "color": "#DB0839",
+    "baseScore": 46,
+    "baseMult": 0.25,
+    "tags": [
+      "group_aqours",
+      "vocal"
+    ],
+    "description": "Aqoursのメンバー。属性はVo。"
+  },
+  {
+    "id": "aqours_you",
+    "name": "渡辺曜",
+    "color": "#66C0FF",
+    "baseScore": 50,
+    "baseMult": 0.3,
+    "tags": [
+      "group_aqours",
+      "dance"
+    ],
+    "description": "Aqoursのメンバー。属性はDa。"
+  },
+  {
+    "id": "aqours_yoshiko",
+    "name": "津島善子",
+    "color": "#C1CAD4",
+    "baseScore": 54,
+    "baseMult": 0.1,
+    "tags": [
+      "group_aqours",
+      "visual"
+    ],
+    "description": "Aqoursのメンバー。属性はVi。"
+  },
+  {
+    "id": "aqours_hanamaru",
+    "name": "国木田花丸",
+    "color": "#FFD010",
+    "baseScore": 58,
+    "baseMult": 0.15,
+    "tags": [
+      "group_aqours",
+      "vocal"
+    ],
+    "description": "Aqoursのメンバー。属性はVo。"
+  },
+  {
+    "id": "aqours_mari",
+    "name": "小原鞠莉",
+    "color": "#C252C6",
+    "baseScore": 61,
+    "baseMult": 0.2,
+    "tags": [
+      "group_aqours",
+      "dance"
+    ],
+    "description": "Aqoursのメンバー。属性はDa。"
+  },
+  {
+    "id": "aqours_ruby",
+    "name": "黒澤ルビィ",
+    "color": "#FF6FBE",
+    "baseScore": 65,
+    "baseMult": 0.25,
+    "tags": [
+      "group_aqours",
+      "visual"
+    ],
+    "description": "Aqoursのメンバー。属性はVi。"
+  },
+  {
+    "id": "niji_ayumu",
+    "name": "上原歩夢",
+    "color": "#ED7D95",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_nijigasaki",
+      "vocal"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。"
+  },
+  {
+    "id": "niji_kasumi",
+    "name": "中須かすみ",
+    "color": "#E7D600",
+    "baseScore": 38,
+    "baseMult": 0.15,
+    "tags": [
+      "group_nijigasaki",
+      "dance"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。"
+  },
+  {
+    "id": "niji_shizuku",
+    "name": "桜坂しずく",
+    "color": "#01B7ED",
+    "baseScore": 40,
+    "baseMult": 0.2,
+    "tags": [
+      "group_nijigasaki",
+      "visual"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。"
+  },
+  {
+    "id": "niji_karin",
+    "name": "朝香果林",
+    "color": "#485EC6",
+    "baseScore": 43,
+    "baseMult": 0.25,
+    "tags": [
+      "group_nijigasaki",
+      "vocal"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。"
+  },
+  {
+    "id": "niji_ai",
+    "name": "宮下愛",
+    "color": "#FF5800",
+    "baseScore": 45,
+    "baseMult": 0.3,
+    "tags": [
+      "group_nijigasaki",
+      "dance"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。"
+  },
+  {
+    "id": "niji_kanata",
+    "name": "近江彼方",
+    "color": "#A664A0",
+    "baseScore": 48,
+    "baseMult": 0.1,
+    "tags": [
+      "group_nijigasaki",
+      "visual"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。"
+  },
+  {
+    "id": "niji_setsuna",
+    "name": "優木せつ菜",
+    "color": "#D81C2F",
+    "baseScore": 50,
+    "baseMult": 0.15,
+    "tags": [
+      "group_nijigasaki",
+      "vocal"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。"
+  },
+  {
+    "id": "niji_emma",
+    "name": "エマ・ヴェルデ",
+    "color": "#84C36E",
+    "baseScore": 53,
+    "baseMult": 0.2,
+    "tags": [
+      "group_nijigasaki",
+      "dance"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。"
+  },
+  {
+    "id": "niji_rina",
+    "name": "天王寺璃奈",
+    "color": "#9CA5B9",
+    "baseScore": 55,
+    "baseMult": 0.25,
+    "tags": [
+      "group_nijigasaki",
+      "visual"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。"
+  },
+  {
+    "id": "niji_shioriko",
+    "name": "三船栞子",
+    "color": "#37B484",
+    "baseScore": 58,
+    "baseMult": 0.3,
+    "tags": [
+      "group_nijigasaki",
+      "vocal"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。"
+  },
+  {
+    "id": "niji_mia",
+    "name": "ミア・テイラー",
+    "color": "#A99E98",
+    "baseScore": 60,
+    "baseMult": 0.1,
+    "tags": [
+      "group_nijigasaki",
+      "dance"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はDa。"
+  },
+  {
+    "id": "niji_lanzhu",
+    "name": "鍾嵐珠",
+    "color": "#F8C8C4",
+    "baseScore": 63,
+    "baseMult": 0.15,
+    "tags": [
+      "group_nijigasaki",
+      "visual"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVi。"
+  },
+  {
+    "id": "niji_yu",
+    "name": "高咲侑",
+    "color": "#1D1D1D",
+    "baseScore": 65,
+    "baseMult": 0.2,
+    "tags": [
+      "group_nijigasaki",
+      "vocal"
+    ],
+    "description": "虹ヶ咲学園スクールアイドル同好会のメンバー。属性はVo。"
+  },
+  {
+    "id": "liella_kanon",
+    "name": "澁谷かのん",
+    "color": "#FF7F27",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_liella",
+      "vocal"
+    ],
+    "description": "Liella!のメンバー。属性はVo。"
+  },
+  {
+    "id": "liella_keke",
+    "name": "唐可可",
+    "color": "#A0FFF9",
+    "baseScore": 38,
+    "baseMult": 0.15,
+    "tags": [
+      "group_liella",
+      "dance"
+    ],
+    "description": "Liella!のメンバー。属性はDa。"
+  },
+  {
+    "id": "liella_chisato",
+    "name": "嵐千砂都",
+    "color": "#FF6E90",
+    "baseScore": 41,
+    "baseMult": 0.2,
+    "tags": [
+      "group_liella",
+      "visual"
+    ],
+    "description": "Liella!のメンバー。属性はVi。"
+  },
+  {
+    "id": "liella_sumire",
+    "name": "平安名すみれ",
+    "color": "#74F466",
+    "baseScore": 44,
+    "baseMult": 0.25,
+    "tags": [
+      "group_liella",
+      "vocal"
+    ],
+    "description": "Liella!のメンバー。属性はVo。"
+  },
+  {
+    "id": "liella_ren",
+    "name": "葉月恋",
+    "color": "#0000A0",
+    "baseScore": 47,
+    "baseMult": 0.3,
+    "tags": [
+      "group_liella",
+      "dance"
+    ],
+    "description": "Liella!のメンバー。属性はDa。"
+  },
+  {
+    "id": "liella_kinako",
+    "name": "桜小路きな子",
+    "color": "#FFF442",
+    "baseScore": 50,
+    "baseMult": 0.1,
+    "tags": [
+      "group_liella",
+      "visual"
+    ],
+    "description": "Liella!のメンバー。属性はVi。"
+  },
+  {
+    "id": "liella_mei",
+    "name": "米女メイ",
+    "color": "#FF3535",
+    "baseScore": 53,
+    "baseMult": 0.15,
+    "tags": [
+      "group_liella",
+      "vocal"
+    ],
+    "description": "Liella!のメンバー。属性はVo。"
+  },
+  {
+    "id": "liella_shiki",
+    "name": "若菜四季",
+    "color": "#B2FFDD",
+    "baseScore": 56,
+    "baseMult": 0.2,
+    "tags": [
+      "group_liella",
+      "dance"
+    ],
+    "description": "Liella!のメンバー。属性はDa。"
+  },
+  {
+    "id": "liella_natsumi",
+    "name": "鬼塚夏美",
+    "color": "#FF51C4",
+    "baseScore": 59,
+    "baseMult": 0.25,
+    "tags": [
+      "group_liella",
+      "visual"
+    ],
+    "description": "Liella!のメンバー。属性はVi。"
+  },
+  {
+    "id": "liella_margarete",
+    "name": "ウィーン・マルガレーテ",
+    "color": "#E49DFD",
+    "baseScore": 62,
+    "baseMult": 0.3,
+    "tags": [
+      "group_liella",
+      "vocal"
+    ],
+    "description": "Liella!のメンバー。属性はVo。"
+  },
+  {
+    "id": "liella_tomari",
+    "name": "鬼塚冬毬",
+    "color": "#76DDDF",
+    "baseScore": 65,
+    "baseMult": 0.1,
+    "tags": [
+      "group_liella",
+      "dance"
+    ],
+    "description": "Liella!のメンバー。属性はDa。"
+  },
+  {
+    "id": "hasu_kaho",
+    "name": "日野下花帆",
+    "color": "#F8B500",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_hasunosora",
+      "vocal"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。"
+  },
+  {
+    "id": "hasu_sayaka",
+    "name": "村野さやか",
+    "color": "#5383C3",
+    "baseScore": 37,
+    "baseMult": 0.15,
+    "tags": [
+      "group_hasunosora",
+      "dance"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。"
+  },
+  {
+    "id": "hasu_kozue",
+    "name": "乙宗梢",
+    "color": "#68BE8D",
+    "baseScore": 40,
+    "baseMult": 0.2,
+    "tags": [
+      "group_hasunosora",
+      "visual"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。"
+  },
+  {
+    "id": "hasu_tsuzuri",
+    "name": "夕霧綴理",
+    "color": "#BA2636",
+    "baseScore": 42,
+    "baseMult": 0.25,
+    "tags": [
+      "group_hasunosora",
+      "vocal"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。"
+  },
+  {
+    "id": "hasu_rurino",
+    "name": "大沢瑠璃乃",
+    "color": "#E7609E",
+    "baseScore": 44,
+    "baseMult": 0.3,
+    "tags": [
+      "group_hasunosora",
+      "dance"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。"
+  },
+  {
+    "id": "hasu_megumi",
+    "name": "藤島慈",
+    "color": "#C8C2C6",
+    "baseScore": 47,
+    "baseMult": 0.1,
+    "tags": [
+      "group_hasunosora",
+      "visual"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。"
+  },
+  {
+    "id": "hasu_ginko",
+    "name": "百生吟子",
+    "color": "#A2D7DD",
+    "baseScore": 49,
+    "baseMult": 0.15,
+    "tags": [
+      "group_hasunosora",
+      "vocal"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。"
+  },
+  {
+    "id": "hasu_kosuzu",
+    "name": "徒町小鈴",
+    "color": "#FAD764",
+    "baseScore": 51,
+    "baseMult": 0.2,
+    "tags": [
+      "group_hasunosora",
+      "dance"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。"
+  },
+  {
+    "id": "hasu_hime",
+    "name": "安養寺姫芽",
+    "color": "#9D8DE2",
+    "baseScore": 53,
+    "baseMult": 0.25,
+    "tags": [
+      "group_hasunosora",
+      "visual"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。"
+  },
+  {
+    "id": "hasu_ceras",
+    "name": "セラス・柳田・リリエンフェルト",
+    "color": "#F56455",
+    "baseScore": 56,
+    "baseMult": 0.3,
+    "tags": [
+      "group_hasunosora",
+      "vocal"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。"
+  },
+  {
+    "id": "hasu_izumi",
+    "name": "桂城泉",
+    "color": "#1EBECD",
+    "baseScore": 58,
+    "baseMult": 0.1,
+    "tags": [
+      "group_hasunosora",
+      "dance"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。"
+  },
+  {
+    "id": "hasu_mica",
+    "name": "錦上マイカ",
+    "color": "#FF9900",
+    "baseScore": 60,
+    "baseMult": 0.15,
+    "tags": [
+      "group_hasunosora",
+      "visual"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVi。"
+  },
+  {
+    "id": "hasu_aoi",
+    "name": "令沢葵",
+    "color": "#EEFBC3",
+    "baseScore": 63,
+    "baseMult": 0.2,
+    "tags": [
+      "group_hasunosora",
+      "vocal"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はVo。"
+  },
+  {
+    "id": "hasu_mion",
+    "name": "紫輪みおん",
+    "color": "#6461BF",
+    "baseScore": 65,
+    "baseMult": 0.25,
+    "tags": [
+      "group_hasunosora",
+      "dance"
+    ],
+    "description": "蓮ノ空女学院スクールアイドルクラブのメンバー。属性はDa。"
+  },
+  {
+    "id": "musical_rurika",
+    "name": "ルリカ",
+    "color": "#73B8E2",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_musical",
+      "vocal"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。"
+  },
+  {
+    "id": "musical_yuzuha",
+    "name": "ユズハ",
+    "color": "#EFEFEF",
+    "baseScore": 38,
+    "baseMult": 0.15,
+    "tags": [
+      "group_musical",
+      "dance"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。"
+  },
+  {
+    "id": "musical_yukino",
+    "name": "ユキノ",
+    "color": "#F58220",
+    "baseScore": 42,
+    "baseMult": 0.2,
+    "tags": [
+      "group_musical",
+      "visual"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。"
+  },
+  {
+    "id": "musical_hikaru",
+    "name": "ヒカル",
+    "color": "#3C6854",
+    "baseScore": 45,
+    "baseMult": 0.25,
+    "tags": [
+      "group_musical",
+      "vocal"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。"
+  },
+  {
+    "id": "musical_maya",
+    "name": "マーヤ",
+    "color": "#E48898",
+    "baseScore": 48,
+    "baseMult": 0.3,
+    "tags": [
+      "group_musical",
+      "dance"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。"
+  },
+  {
+    "id": "musical_anzu",
+    "name": "アンズ",
+    "color": "#D81F35",
+    "baseScore": 52,
+    "baseMult": 0.1,
+    "tags": [
+      "group_musical",
+      "visual"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。"
+  },
+  {
+    "id": "musical_misuzu",
+    "name": "ミスズ",
+    "color": "#004C71",
+    "baseScore": 55,
+    "baseMult": 0.15,
+    "tags": [
+      "group_musical",
+      "vocal"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。"
+  },
+  {
+    "id": "musical_toa",
+    "name": "トア",
+    "color": "#FF8C90",
+    "baseScore": 58,
+    "baseMult": 0.2,
+    "tags": [
+      "group_musical",
+      "dance"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はDa。"
+  },
+  {
+    "id": "musical_rena",
+    "name": "レナ",
+    "color": "#ABC900",
+    "baseScore": 62,
+    "baseMult": 0.25,
+    "tags": [
+      "group_musical",
+      "visual"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVi。"
+  },
+  {
+    "id": "musical_sayaka",
+    "name": "サヤカ",
+    "color": "#FFEE50",
+    "baseScore": 65,
+    "baseMult": 0.3,
+    "tags": [
+      "group_musical",
+      "vocal"
+    ],
+    "description": "スクールアイドルミュージカルのメンバー。属性はVo。"
+  },
+  {
+    "id": "iki_polka",
+    "name": "高橋ポルカ",
+    "color": "#FFFF66",
+    "baseScore": 35,
+    "baseMult": 0.1,
+    "tags": [
+      "group_ikizulive",
+      "vocal"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVo。"
+  },
+  {
+    "id": "iki_mai",
+    "name": "麻布麻衣",
+    "color": "#4D93D9",
+    "baseScore": 38,
+    "baseMult": 0.15,
+    "tags": [
+      "group_ikizulive",
+      "dance"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はDa。"
+  },
+  {
+    "id": "iki_rei",
+    "name": "五桐玲",
+    "color": "#B5E6A2",
+    "baseScore": 42,
+    "baseMult": 0.2,
+    "tags": [
+      "group_ikizulive",
+      "visual"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVi。"
+  },
+  {
+    "id": "iki_hanabi",
+    "name": "駒形花火",
+    "color": "#FF4747",
+    "baseScore": 45,
+    "baseMult": 0.25,
+    "tags": [
+      "group_ikizulive",
+      "vocal"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVo。"
+  },
+  {
+    "id": "iki_kiseki",
+    "name": "金澤奇跡",
+    "color": "#FFB6C1",
+    "baseScore": 48,
+    "baseMult": 0.3,
+    "tags": [
+      "group_ikizulive",
+      "dance"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はDa。"
+  },
+  {
+    "id": "iki_noriko",
+    "name": "調布のりこ",
+    "color": "#CC66FF",
+    "baseScore": 52,
+    "baseMult": 0.1,
+    "tags": [
+      "group_ikizulive",
+      "visual"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVi。"
+  },
+  {
+    "id": "iki_yukuri",
+    "name": "春宮ゆくり",
+    "color": "#C0E6F5",
+    "baseScore": 55,
+    "baseMult": 0.15,
+    "tags": [
+      "group_ikizulive",
+      "vocal"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVo。"
+  },
+  {
+    "id": "iki_kaguya",
+    "name": "此花輝夜",
+    "color": "#FF5B9D",
+    "baseScore": 58,
+    "baseMult": 0.2,
+    "tags": [
+      "group_ikizulive",
+      "dance"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はDa。"
+  },
+  {
+    "id": "iki_midori",
+    "name": "山田真緑",
+    "color": "#3FBF7F",
+    "baseScore": 62,
+    "baseMult": 0.25,
+    "tags": [
+      "group_ikizulive",
+      "visual"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVi。"
+  },
+  {
+    "id": "iki_shione",
+    "name": "佐々木翔音",
+    "color": "#F2F2F2",
+    "baseScore": 65,
+    "baseMult": 0.3,
+    "tags": [
+      "group_ikizulive",
+      "vocal"
+    ],
+    "description": "イキヅライブ！のメンバー。属性はVo。"
+  },
+  {
+    "id": "curse_fatigue",
+    "name": "疲労",
+    "color": "#64748B",
+    "baseScore": 0,
+    "baseMult": 0,
+    "tags": [],
+    "description": "体が重い。スコアにならず手札を塞ぐお邪魔カード。",
+    "isCurse": true
+  },
+  {
+    "id": "curse_anxiety",
+    "name": "不安",
+    "color": "#475569",
+    "baseScore": 0,
+    "baseMult": 0,
+    "tags": [],
+    "description": "心がざわつく。スコアにならず手札を塞ぐお邪魔カード。",
+    "isCurse": true
+  }
+]
